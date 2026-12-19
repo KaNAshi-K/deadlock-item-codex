@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10161e"><title>Deadlock Item Codex</title><meta name="description" content="An independent reference for all 156 Deadlock standard shop items, exact stats, upgrades and counters."><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><a class="brand" href="#" aria-label="Item Codex home"><span class="mark">D</span><span>DEADLOCK <strong>ITEM CODEX</strong></span></a><nav><button id="browseNav" class="nav active">Encyclopedia</button><button id="counterNav" class="nav">Counter guide</button><button id="savedNav" class="nav">Saved <span id="savedCount">0</span></button></nav><div class="patch"><span></span><b>Build 6913</b><small>Data verified 19 Dec 2026</small></div></header>
+<main>
+<section class="intro"><div><div class="kicker">INDEPENDENT SHOP REFERENCE</div><h1>Know what to buy.</h1><p>Explore the shop, understand each item's effects, and find the right answers to enemy builds.</p></div><div class="intro-count"><strong>156</strong><span>standard items<br>4 price tiers</span></div></section>
+<section id="counterView" hidden><div class="section-head"><div><h2>Counter-buying guide</h2><p>Select the problem you're facing to see relevant shop items.</p></div></div><div id="counterGrid" class="counter-grid"></div></section>
+<section id="catalog">
+<div class="category-row" id="categories"></div>
+<div class="workspace">
+<aside class="filters"><div class="filter-head"><h2>Filters</h2><button id="clearFilters" class="text-btn">Reset</button></div>
+<div class="filter-group"><h3>Price tier</h3><div id="tiers"></div></div>
+<div class="filter-group"><h3>Activation</h3><div id="types"></div></div>
+<div class="filter-group"><h3>Counter a threat</h3><div id="counterFilters"></div></div>
+<div class="source-card"><div class="kicker">DATA SOURCE</div><p>Snapshot from Deadlock API, cross-checked against build 6913 and the current shop count.</p><a href="https://api.deadlock-api.com/v1/assets/items?client_version=6913" target="_blank" rel="noopener">Game data</a> · <a href="https://deadlock.wiki/Items" target="_blank" rel="noopener">Wiki</a><br><a href="https://deadlockvault.net/patches" target="_blank" rel="noopener">Patch history</a></div>
+</aside>
+<div class="results">
+<div class="search-row"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search items, effects or stats…" autocomplete="off"><kbd>/</kbd></label><label class="sort"><span class="sr-only">Sort items</span><select id="sort"><option value="tier">Tier, low to high</option><option value="name">Name, A–Z</option><option value="high">Tier, high to low</option></select></label></div>
+<div class="result-meta"><div><b id="resultCount">Loading…</b><span id="activeTag"></span></div><button id="mobileFilters" class="text-btn">Filters</button><div class="legend"><span class="dot weapon"></span>Weapon <span class="dot vitality"></span>Vitality <span class="dot spirit"></span>Spirit</div></div>
+<div id="counterNote" hidden></div><div id="items" class="item-grid" aria-live="polite"></div>
+<div id="empty" class="empty" hidden><h2>No matching items</h2><p>Try a different search or clear the filters.</p><button id="emptyReset" class="primary">Clear filters</button></div>
+</div></div></section>
+</main>
+<footer>Independent fan reference · Standard shop only; Street Brawl and corrupted variants excluded. Icons provided through Deadlock API. Base values are not hero-specific calculations. <span>Not affiliated with Valve.</span></footer>
+<div id="overlay" hidden></div><aside id="drawer" class="drawer" hidden role="dialog" aria-modal="true" aria-label="Item details"><div id="detail"></div></aside>
+<script src="app.js" defer></script></body></html>

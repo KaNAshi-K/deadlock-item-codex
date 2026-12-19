@@ -1,0 +1,156 @@
+Extra Charge|Adds one charge and boosts the spirit power of charge-based abilities.
+Extra Spirit|Makes spirit-scaling abilities more powerful.
+Golden Goose Egg|Invest early to earn souls while alive. Activate later to cash out the accumulated value and gain permanent bonuses; you deal less damage while holding it.
+Mystic Burst|Periodically boosts an ability hit that crosses the damage threshold.
+Mystic Expansion|Choose one ability to increase its reach and area of effect.
+Mystic Regeneration|Damaging heroes with spirit gives temporary health regeneration, with separate stacks for different heroes.
+Rusted Barrel|Activate on a target to weaken their gun fire rate and bullet resistance.
+Spirit Strike|Melee a hero to add spirit damage and weaken their spirit resistance; heavy melee has a shorter proc cooldown.
+Arcane Surge|Dash-jump before casting to temporarily improve the next ability's reach, duration and power.
+Bullet Resist Shredder|Spirit hits make enemies more vulnerable to gunfire.
+Cold Front|Activate a surrounding ice wave to damage and slow nearby opponents.
+Compress Cooldown|Choose one ability to make it available more often.
+Duration Extender|Choose one ability to increase how long its effects last.
+Improved Spirit|Raises spirit power and out-of-combat recovery.
+Mystic Slow|Spirit hits slow movement and shorten enemy dashes.
+Mystic Vulnerability|Spirit hits weaken enemy spirit resistance, helping subsequent ability damage.
+Quicksilver Reload|Choose an ability that periodically gains extra spirit damage, reloads your gun and grants fire rate when cast.
+Slowing Hex|Target an enemy to slow them and prevent movement-specific abilities and items; does not prevent ordinary stamina usage.
+Spirit Sap|Target an enemy to lower their spirit resistance and power, reducing their damage while increasing your own.
+Suppressor|Spirit hits reduce enemy firing speed.
+Decay|Apply nonlethal current-health damage over time and healing reduction; the damage does not trigger item procs.
+Disarming Hex|Temporarily stop a targeted enemy from firing and reduce their bullet resistance.
+Greater Expansion|Increase the reach and area of all applicable abilities and items.
+Knockdown|Mark an enemy for a delayed stun, particularly useful against airborne targets and interruptible channels.
+Radiant Regeneration|Casting an ability in combat periodically heals you and grants movement speed.
+Rapid Recharge|Gain more ability charges, stronger charged abilities and faster recharge.
+Silence Wave|Send out a damaging wave that prevents enemy ability casts. It will not stop an already-channeling ability.
+Spirit Snatch|Melee heroes to deal spirit damage and temporarily steal spirit resistance and power; light melee is less effective.
+Superior Cooldown|Reduce the wait between all applicable abilities.
+Superior Duration|Extend applicable abilities and item effects.
+Surge of Power|Imbue one ability with extra spirit power; casting it temporarily increases firing and movement speed.
+Tankbuster|Periodically add resistance-ignoring damage based on enemy current health to sufficiently strong ability hits.
+Torment Pulse|Automatically damage up to two nearby enemies at regular intervals.
+Arctic Blast|Activate an ice wave that damages, freezes and then slows enemies, halting their stamina recovery during the slow.
+Boundless Spirit|Significantly boosts spirit power while improving health and recovery.
+Cursed Relic|Interrupt and disable a target's abilities, weapon and items, stripping non-ultimate buffs; your damage is also reduced temporarily.
+Echo Shard|Activate to reset one selected non-ultimate ability; cooldown depends partly on that ability.
+Escalating Exposure|Repeated spirit hits stack an amplifier for your spirit damage against that enemy.
+Ethereal Shift|Become briefly invulnerable, then gain temporary spirit power, spirit resistance and movement speed.
+Focus Lens|Silence a chosen enemy and deal an additional portion of the damage they receive when the silence ends.
+Lightning Scroll|Ultimate damage plants a delayed blast that deals spirit damage and stuns.
+Magic Carpet|Summon a flying escape or repositioning tool that resists slows; taking other actions dismisses it.
+Mercurial Magnum|Casting the chosen ability periodically reloads and buffs your gun, adding spirit-scaling bullet damage until you reload again.
+Mystic Reverb|Imbue one ability to grant lifesteal, slow its victim and deal delayed splash damage around them.
+Refresher|Instantly reset all ability cooldowns and restore their charges.
+Scourge|Buff yourself or an ally with spirit resistance and debuff resistance plus a damaging aura based on enemies' max health.
+Spirit Burn|Deal enough spirit damage quickly to ignite a target with an explosion, damage over time and strong anti-healing.
+Transcendent Cooldown|Reduce cooldowns of both abilities and items.
+Vortex Web|Throw a device that pulls enemies together, impairs mobility and applies Slowing Hex; alternate cast targets a unit directly.
+Extra Health|Increases your maximum health.
+Extra Regen|Improves in-combat health regeneration and out-of-combat recovery.
+Extra Stamina|Provides another stamina bar and faster stamina recovery.
+Grit|Activate a short-lived protective barrier.
+Healing Rite|Heal yourself or an ally over time and grant sprint speed; hostile hero or objective damage cancels the effect.
+Melee Lifesteal|Periodically heal when landing melee attacks; sustain is reduced against non-heroes.
+Rebuttal|Successfully parry a hero's melee attack to heal, reflect the parried damage and gain a temporary damage bonus.
+Sprint Boots|Travel faster while sprinting and recover health more quickly out of combat.
+Battle Vest|Provides bullet resistance and, while healthy, extra gun damage and fire rate.
+Bullet Lifesteal|Heal from bullet damage and gain health and gun damage.
+Debuff Reducer|Shortens negative status effects applied to you.
+Enchanter's Emblem|Gives spirit resistance and, while healthy, spirit power and faster ability cooldowns.
+Enduring Speed|Move faster and reduce the severity of movement slows.
+Guardian Ward|Protect yourself or an ally with a barrier and speed boost; using it on allies halves its cooldown.
+Healbane|Apply anti-healing through spirit hits and recover health if an affected hero dies.
+Healing Booster|Increases the effectiveness of your outgoing healing.
+Reactive Barrier|Automatically gain a barrier when hit by specified disabling effects.
+Restorative Locket|Build stacks when nearby enemies cast abilities; activate to restore health and stamina based on stacks.
+Return Fire|Temporarily retaliate against attackers whenever their bullets or abilities damage you.
+Spirit Lifesteal|Heal through spirit damage and gain health and spirit power.
+Spirit Shielding|Absorb sustained bursts of spirit damage with an automatic barrier and spirit resistance.
+Trophy Collector|Accumulate sprint speed, ability reach and soul income from kills and assists; stacks survive death.
+Weapon Shielding|Gain bullet resistance and an automatic barrier after taking enough weapon damage quickly.
+Bullet Resilience|Provides substantial bullet resistance with extra protection below half health.
+Counterspell|Time a parry against an enemy ability or item to negate its effects, then gain healing, speed and spirit power.
+Dispel Magic|Cleanse non-ultimate debuffs to gain healing and movement speed; cannot activate during stun or sleep.
+Fortitude|Gain substantial max health, rapid recovery after avoiding damage, and movement speed while healthy.
+Fury Trance|Activate for faster fire rate, spirit resistance and freer movement while shooting, at the expense of abilities and stamina.
+Healing Nova|Activate to heal yourself and nearby allies.
+Lifestrike|Periodically melee an enemy to heal and slow them; healing is weaker against non-heroes.
+Majestic Leap|Jump high to rotate or retreat with a barrier; activate again to dive. Recent enemy hero damage temporarily blocks use.
+Metal Skin|Temporarily become immune to bullet damage, with mobility penalties.
+Rescue Beam|Channel healing on yourself and an ally, with the option of pulling the ally to safety.
+Spirit Resilience|Provides substantial spirit resistance with extra protection below half health.
+Stamina Mastery|Adds stamina, accelerates recovery and enables an extra aerial jump or dash before landing.
+Veil Walker|Cross a cosmic veil to briefly become hidden, recover health and move faster.
+Warp Stone|Teleport forward and gain temporary bullet resistance.
+Cheat Death|Survive otherwise fatal damage briefly and cleanse non-stun debuffs, but suffer damage and healing penalties during the effect.
+Colossus|Temporarily grow larger and tougher, gain melee damage and slow nearby opponents.
+Divine Barrier|Cleanse non-stun debuffs from an ally or yourself, applying a barrier and speed; allied casts halve cooldown.
+Diviner's Kevlar|Casting your ultimate grants a large temporary barrier and extra spirit power.
+Healing Tempo|Your qualifying heals give their recipient a movement and fire-rate buff.
+Indomitable|Automatically cleanse the next qualifying disable, gain a barrier and reduce ability cooldowns.
+Infuser|Activate a temporary spike in spirit power and spirit lifesteal for ability-heavy fights.
+Inhibitor|Build up a debuff through bullets that reduces enemy damage output and healing.
+Juggernaut|Improves speed, regeneration and slow resistance; opponents shooting you have their fire rate reduced.
+Leech|Gain lifesteal from both weapon and spirit damage, plus some protection against enemy healing reduction.
+Phantom Strike|Teleport onto an enemy, pull them down, deal damage and briefly disarm and slow them.
+Plated Armor|Gain a chance to negate bullet damage or bullet on-hit effects.
+Siphon Bullets|Repeated bullet hits temporarily steal a percentage of enemy maximum health.
+Spellbreaker|Periodically reduces a large incoming spirit damage hit; also provides resistance and debuff protection.
+Unstoppable|Activate before a dangerous fight to suppress and prevent several major disables; cannot use while stunned or asleep.
+Vampiric Burst|Activate for intense bullet lifesteal, fast fire rate and ammunition even beyond normal magazine capacity.
+Witchmail|Significant enemy spirit hits reduce a random ability's remaining cooldown.
+Close Quarters|Deal more gun damage to nearby enemies and resist melee damage.
+Extended Magazine|Carry more bullets per reload and gain weapon damage.
+Headshot Booster|Periodically add bonus damage to your next headshot against a hero.
+High-Velocity Rounds|Make bullets travel faster and increase weapon damage.
+Monster Rounds|Farm NPCs more efficiently by dealing more gun damage to them and resisting their bullets.
+Rapid Rounds|Increases firing speed.
+Restorative Shot|Periodically heal by hitting a hero, NPC or orb with a bullet.
+Active Reload|Press reload again during its timing window for instant completion and a temporary speed, fire-rate and lifesteal boost.
+Fleetfoot|Move freely while shooting; activate for speed and slow resistance.
+Intensifying Magazine|Sustained gunfire ramps up weapon damage until it reaches a cap.
+Kinetic Dash|Dash-jump for temporary bonus ammo and firing speed.
+Long Range|Deal substantially more weapon damage when attacking from outside the minimum distance.
+Melee Charge|Improve heavy melee reach and periodically boost its damage.
+Mystic Shot|Periodically add spirit damage to a bullet.
+Opening Rounds|Deal more weapon damage to targets above half health.
+Recharging Rush|Deal enough weapon damage quickly to restore one charge for each charge-based ability.
+Slowing Bullets|Build up a movement slow with bullet hits and reduce dash distance.
+Spirit Shredder|Gun hits weaken enemy spirit resistance and allow you and allies to gain spirit lifesteal against them.
+Split Shot|Temporarily fire multiple shots; hitting multiple heroes in one attack builds weapon damage.
+Stalker|Close-range gun damage opens a wound that deals spirit damage over time, reveals the target, reduces bullet resistance and grants movement speed.
+Swift Striker|Gain fire rate and sprint speed.
+Titanic Magazine|Greatly increase magazine capacity and weapon damage.
+Weakening Headshot|Headshots strip some of the target's bullet resistance.
+Alchemical Fire|Throw a damaging zone that ramps up spirit damage and lowers bullet resistance of enemies standing inside it.
+Ballistic Enchantment|Extend a chosen ability's range and build gun damage by hitting different heroes with it.
+Berserker|Sustained incoming damage builds weapon damage stacks.
+Blood Tribute|Toggle an ongoing health cost in exchange for firing speed, movement speed and debuff resistance.
+Burst Fire|Periodically gain a burst of firing and movement speed after landing a bullet on a hero.
+Cultist Sacrifice|Consume an enemy NPC for bonus souls and a long-lasting buff; improves farming too.
+Escalating Resilience|Build temporary bullet resistance stacks by shooting heroes.
+Express Shot|Periodically fire a double attack with improved damage and bullet speed at an extra ammo cost.
+Headhunter|Periodically reward hero headshots with bonus weapon damage, healing and movement speed.
+Heroic Aura|Provide nearby allies with bullet resistance; activate to give your group firing and movement speed.
+Hollow Point|While above the health threshold, gain extra gun damage and reduce opponents' bullet resistance with hits.
+Hunter's Aura|Reduce nearby opponents' bullet resistance and fire rate; effect doubles against a lone nearby hero.
+Point Blank|Deal extra gun damage up close and slow nearby enemies with bullets.
+Shadow Weave|Activate stealth to approach or escape; breaking it by attacking or casting grants temporary offensive buffs.
+Sharpshooter|Increase long-distance weapon damage, bullet speed, zoom and range, at some movement-speed cost.
+Spirit Rend|Gun hits weaken spirit resistance and provide spirit lifesteal against the target; headshots stack further resistance reduction.
+Tesla Bullets|Shots can trigger a chain of shock damage across nearby enemies.
+Toxic Bullets|Build up a max-health bleed through gun hits and reduce the victim's incoming healing.
+Weighted Shots|Improve weapon damage and debuff resistance while applying a buildup slow through bullets; reduces your mobility.
+Armor Piercer|Bullets have a chance to pierce enemies and bypass their bullet resistance.
+Capacitor|Adds chaining shock damage and an active projectile that damages, slows and prevents enemy movement abilities, items and stamina use.
+Crippling Headshot|Headshots weaken both resistance types and incoming healing.
+Crushing Fists|Melee hits refill ammo and stack a bullet-resistance debuff; sufficient stacks stun the victim.
+Frenzy|Dropping below half health triggers temporary gun and movement buffs and reduces existing debuffs.
+Glass Cannon|Greatly increase weapon damage at the cost of max health; kills stack fire rate and deaths remove a stack.
+Lucky Shot|Bullets have a chance to deal additional weapon damage that cannot critically hit.
+Ricochet|Bullets bounce to nearby targets for partial damage and carry on-hit effects.
+Silencer|Sustained gunfire builds up a silence and reduces enemy spirit damage; targets gain a temporary immunity to repeated buildup.
+Spellslinger|Cast abilities or items in combat to build stacking fire-rate and reload-speed bonuses.
+Spiritual Overflow|Sustained gunfire against heroes builds toward a temporary fire-rate, spirit power and spirit lifesteal boost.
