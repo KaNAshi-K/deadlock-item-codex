@@ -1,0 +1,11 @@
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.BuildEngine=factory();})(typeof globalThis!=='undefined'?globalThis:this,function(){
+ 'use strict';
+ function catalog(rows){if(!Array.isArray(rows))throw Error('Item data is unavailable');const map=new Map();for(const x of rows){if(!x||typeof x.id!=='string'||!x.id||typeof x.name!=='string'||!['weapon','vitality','spirit'].includes(x.category)||!Number.isSafeInteger(x.cost)||x.cost<0||!Array.isArray(x.components)||!Array.isArray(x.upgrades)||map.has(x.id))throw Error('Invalid item record');map.set(x.id,x)}return map;}
+ function validate(ids,map){if(!Array.isArray(ids)||new Set(ids).size!==ids.length||ids.some(id=>!map.has(id)))throw Error('Build contains missing or duplicate items');for(let i=0;i<ids.length;i++)for(let j=i+1;j<ids.length;j++)if(ancestor(ids[i],ids[j],map)||ancestor(ids[j],ids[i],map))throw Error('Build contains a component and its upgrade');return ids;}
+ function ancestor(a,b,map,seen=new Set()){if(seen.has(b))return false;seen.add(b);const x=map.get(b);return !!x&&x.components.some(c=>c===a||ancestor(a,c,map,seen));}
+ function add(ids,id,map){validate(ids,map);if(!map.has(id))throw Error('Unknown item');if(ids.includes(id))throw Error('Already selected');const item=map.get(id);if(ids.some(x=>ancestor(x,id,map)||ancestor(id,x,map)))throw Error('Related component selected; use upgrade or remove it first');return [...ids,id];}
+ function remove(ids,id,map){validate(ids,map);if(!ids.includes(id))throw Error('Item not selected');return ids.filter(x=>x!==id);}
+ function upgrade(ids,from,to,map){validate(ids,map);const a=map.get(from),b=map.get(to);if(!a||!b||!ids.includes(from)||ids.includes(to))throw Error('Upgrade is unavailable');if(b.components.length!==1||b.components[0]!==from||b.cost<a.cost)throw Error('Upgrade cost cannot be verified');const next=ids.map(x=>x===from?to:x);validate(next,map);return {ids:next,incremental:b.cost-a.cost};}
+ function totals(ids,map){validate(ids,map);const categories={weapon:0,vitality:0,spirit:0};for(const id of ids){const x=map.get(id);categories[x.category]+=x.cost}return {count:ids.length,categories,total:Object.values(categories).reduce((a,b)=>a+b,0),uncertain:ids.some(id=>map.get(id).components.length>1)};}
+ return {catalog,validate,add,remove,upgrade,totals};
+});

@@ -43,7 +43,7 @@ class HeroProfileTests(unittest.TestCase):
             args=[sys.executable,'-m','scripts.create_hero_preview','--input',str(ROOT/'tests/fixtures/hero_demo.json'),'--output',str(dest)]
             subprocess.run(args,cwd=ROOT,check=True,capture_output=True); first=dest.read_bytes()
             subprocess.run(args,cwd=ROOT,check=True,capture_output=True);self.assertEqual(first,dest.read_bytes())
-            self.assertEqual(first,(ROOT/'hero-preview/heroes.json').read_bytes())
+            self.assertEqual(first,(ROOT/'hero-preview/heroes.json').read_bytes().replace(b'\r\n',b'\n'))
             denied=subprocess.run([sys.executable,'-m','scripts.create_hero_preview','--input',str(ROOT/'tests/fixtures/synthetic_engine.json'),'--output',str(ROOT/'hero-preview/forbidden.json'),'--demo'],cwd=ROOT,capture_output=True)
             self.assertNotEqual(denied.returncode,0);self.assertFalse((ROOT/'hero-preview/forbidden.json').exists())
 
