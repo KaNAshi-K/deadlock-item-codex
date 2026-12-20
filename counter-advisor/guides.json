@@ -1,0 +1,206 @@
+[
+  {
+    "key": "healing",
+    "title": "Excessive healing",
+    "note": "Apply healing reduction to enemies who sustain through lifesteal, healing or regeneration. Pick a delivery method you can reliably trigger.",
+    "names": [
+      "Healbane",
+      "Toxic Bullets",
+      "Decay",
+      "Crippling Headshot",
+      "Inhibitor",
+      "Spirit Burn"
+    ]
+  },
+  {
+    "key": "gun",
+    "title": "High gun damage",
+    "note": "Choose bullet resistance or shielding for sustained gunfire. Metal Skin blocks bullets temporarily; disarm or fire-rate reduction can neutralize a dangerous shooter.",
+    "names": [
+      "Rusted Barrel",
+      "Battle Vest",
+      "Weapon Shielding",
+      "Return Fire",
+      "Suppressor",
+      "Bullet Resilience",
+      "Escalating Resilience",
+      "Metal Skin",
+      "Hunter's Aura",
+      "Disarming Hex",
+      "Plated Armor",
+      "Juggernaut",
+      "Phantom Strike"
+    ]
+  },
+  {
+    "key": "spirit",
+    "title": "High spirit damage",
+    "note": "Spirit resistance protects against ability damage. Spellbreaker is particularly useful against large individual hits; Counterspell rewards timing.",
+    "names": [
+      "Enchanter's Emblem",
+      "Spirit Shielding",
+      "Spirit Sap",
+      "Spirit Resilience",
+      "Counterspell",
+      "Spellbreaker",
+      "Scourge",
+      "Witchmail",
+      "Silencer"
+    ]
+  },
+  {
+    "key": "cc",
+    "title": "Stuns & disables",
+    "note": "Reduce debuff duration, gain barriers or cleanse effects. Activate Unstoppable before being disabled; Dispel Magic cannot be used while stunned or asleep.",
+    "names": [
+      "Debuff Reducer",
+      "Reactive Barrier",
+      "Counterspell",
+      "Dispel Magic",
+      "Divine Barrier",
+      "Indomitable",
+      "Unstoppable",
+      "Spellbreaker"
+    ]
+  },
+  {
+    "key": "mobility",
+    "title": "Mobile / escaping enemies",
+    "note": "Slows and mobility restrictions hinder escapes. Knockdown is especially useful against airborne targets; Slowing Hex blocks movement abilities but not ordinary stamina.",
+    "names": [
+      "Slowing Bullets",
+      "Slowing Hex",
+      "Mystic Slow",
+      "Cold Front",
+      "Point Blank",
+      "Weighted Shots",
+      "Knockdown",
+      "Capacitor",
+      "Arctic Blast",
+      "Vortex Web",
+      "Phantom Strike"
+    ]
+  },
+  {
+    "key": "channels",
+    "title": "Channelled ultimates",
+    "note": "Interrupt a channel using a stun or a direct interrupt. Ordinary silence does not interrupt an already-channeling ability. Knockdown requires planning around its delay.",
+    "names": [
+      "Knockdown",
+      "Cursed Relic",
+      "Arctic Blast",
+      "Crushing Fists",
+      "Lightning Scroll"
+    ]
+  },
+  {
+    "key": "resistance",
+    "title": "High enemy resistance",
+    "note": "Match the shred to your damage type. Bullet resistance reduction helps your gun; spirit resistance reduction helps ability damage. Armor Piercer bypasses resistance on its procs.",
+    "names": [
+      "Rusted Barrel",
+      "Spirit Strike",
+      "Bullet Resist Shredder",
+      "Weakening Headshot",
+      "Spirit Shredder",
+      "Mystic Vulnerability",
+      "Spirit Sap",
+      "Alchemical Fire",
+      "Hollow Point",
+      "Hunter's Aura",
+      "Spirit Rend",
+      "Spirit Snatch",
+      "Armor Piercer",
+      "Crippling Headshot",
+      "Escalating Exposure",
+      "Tankbuster"
+    ]
+  },
+  {
+    "key": "health",
+    "title": "High maximum health",
+    "note": "Health-based damage and health theft become useful against bulky enemies. Some effects use current health, while others use maximum health; check the item description.",
+    "names": [
+      "Toxic Bullets",
+      "Decay",
+      "Tankbuster",
+      "Scourge",
+      "Siphon Bullets"
+    ]
+  },
+  {
+    "key": "farming",
+    "title": "Slow farming",
+    "note": "Boost NPC damage, clear groups with chain hits or gain extra souls. Invest only when your immediate survivability and lane needs allow.",
+    "names": [
+      "Monster Rounds",
+      "Cultist Sacrifice",
+      "Tesla Bullets",
+      "Ricochet",
+      "Cold Front",
+      "Torment Pulse"
+    ]
+  },
+  {
+    "key": "melee",
+    "title": "Melee-heavy enemies",
+    "note": "Melee resist reduces incoming melee damage, and Rebuttal rewards a successful parry. Avoid relying on bullet-only immunity against melee.",
+    "names": [
+      "Rebuttal",
+      "Close Quarters",
+      "Point Blank",
+      "Torment Pulse",
+      "Juggernaut"
+    ]
+  },
+  {
+    "key": "survive",
+    "title": "Burst & dive pressure",
+    "note": "Barriers, temporary invulnerability, repositioning and health can buy time against a dive. Choose based on the damage and disables threatening you.",
+    "names": [
+      "Grit",
+      "Extra Health",
+      "Guardian Ward",
+      "Reactive Barrier",
+      "Weapon Shielding",
+      "Spirit Shielding",
+      "Metal Skin",
+      "Warp Stone",
+      "Rescue Beam",
+      "Ethereal Shift",
+      "Cheat Death",
+      "Diviner's Kevlar"
+    ]
+  },
+  {
+    "key": "sustain",
+    "title": "Lane sustain & recovery",
+    "note": "Use regeneration, targeted healing or damage-linked lifesteal to stay healthy. Check whether your hero reliably lands bullets, melee or spirit damage.",
+    "names": [
+      "Extra Regen",
+      "Healing Rite",
+      "Restorative Shot",
+      "Melee Lifesteal",
+      "Mystic Regeneration",
+      "Bullet Lifesteal",
+      "Spirit Lifesteal",
+      "Restorative Locket",
+      "Fortitude",
+      "Healing Nova",
+      "Leech"
+    ]
+  },
+  {
+    "key": "cooldown",
+    "title": "Long ability cooldowns",
+    "note": "Choose ability-specific cooldown reduction early or a global upgrade later. Refresher and Echo Shard reset cooldowns rather than continuously reducing them.",
+    "names": [
+      "Compress Cooldown",
+      "Superior Cooldown",
+      "Transcendent Cooldown",
+      "Refresher",
+      "Echo Shard",
+      "Witchmail"
+    ]
+  }
+]

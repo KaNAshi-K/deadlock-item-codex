@@ -19,7 +19,20 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
  await ev("document.querySelector('#module').contentDocument.querySelector('#results a').click()");
  await wait("document.querySelector('#module')?.contentDocument?.querySelector('#import-result')?.textContent.includes('Build preview')");
  assert.equal(await ev("document.querySelector('#module').contentDocument.querySelector('#import-add').disabled"),false);
+ await ev("document.querySelector('[data-view=advisor]').click()");
+ await wait("document.querySelector('#module')?.contentDocument?.querySelectorAll('input[name=threat]').length===13");
+ await ev("(()=>{let d=document.querySelector('#module').contentDocument;d.querySelector('input[value=healing]').checked=true;d.querySelector('#run').click()})()");
+ assert.equal(await ev("document.querySelector('#module').contentDocument.querySelectorAll('#results .card').length"),6);
+ assert.ok(await ev("document.querySelector('#module').contentDocument.body.textContent.includes('not statistical evidence')"));
+ await ev("document.querySelector('#module').contentDocument.querySelector('#results details summary').click()");
+ assert.ok(await ev("document.querySelector('#module').contentDocument.querySelector('#results details').open"));
+ await ev("document.querySelector('#module').contentDocument.querySelector('#results a').click()");
+ await wait("document.querySelector('#module')?.contentDocument?.querySelector('#import-result')?.textContent.includes('Build preview')");
+ assert.equal(await ev("document.querySelector('#module').contentDocument.querySelector('#import-add').disabled"),false);
  await ev("document.querySelector('[data-view=items]').click()");await wait("document.querySelector('#module')?.contentDocument?.querySelectorAll('.item-card').length===156");assert.equal(await ev("document.querySelector('#module').contentDocument.querySelector('#savedCount').textContent"),'1');
+ await ev("document.querySelector('[data-view=advisor]').click()");await wait("document.querySelector('#module')?.contentDocument?.querySelector('#example')!==null");
+ await ev("document.querySelector('#module').contentDocument.querySelector('#example').click()");
+ assert.ok(await ev("document.querySelector('#module').contentDocument.querySelector('#status').textContent.includes('Fictional')"));
  for(const width of [768,390]){await call('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width<600});await delay(150);assert.ok(await ev('document.documentElement.scrollWidth<=innerWidth'));assert.ok(await ev("(()=>{let f=document.querySelector('#module');return f.contentDocument.documentElement.scrollWidth<=f.clientWidth})()"));}
  if(process.env.INTEGRATED_SCREENSHOT_DIR){let r=await call('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(process.env.INTEGRATED_SCREENSHOT_DIR,'integrated-mobile.png'),Buffer.from(r.data,'base64'))}
  console.log(JSON.stringify({items:items.count,heroes:'loaded',buildLab:'loaded',saved:'preserved',focus:'navigation retained',layouts:[1440,768,390]},null,2));ws.close();

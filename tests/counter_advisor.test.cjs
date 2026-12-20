@@ -1,0 +1,14 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),cp=require('node:child_process');
+const engine=require('../build-lab/engine.js'),advisor=require('../counter-advisor/engine.js');
+const items=JSON.parse(fs.readFileSync('docs/items.json','utf8')),guides=JSON.parse(fs.readFileSync('counter-advisor/guides.json','utf8'));
+const before=fs.readFileSync('counter-advisor/guides.json','utf8');cp.execFileSync(process.execPath,['scripts/extract_counter_guides.cjs']);assert.equal(fs.readFileSync('counter-advisor/guides.json','utf8'),before);assert.equal(guides.length,13);
+const base={items,guides,threats:['healing'],inventory:[],budget:6400,stage:'early',engine};
+const result=advisor.recommend(base);assert.equal(result.items.length,6);assert.ok(result.items.every(x=>x.threats[0].key==='healing'));assert.deepEqual(advisor.recommend(base),result);
+assert.ok(advisor.recommend({...base,budget:0}).items.length===0);assert.ok(advisor.recommend({...base,budget:800}).items.every(x=>x.item.cost<=800));
+const first=result.items[0].item;assert.ok(!advisor.recommend({...base,inventory:[first.id]}).items.some(x=>x.item.id===first.id));
+const two=advisor.recommend({...base,threats:['healing','health']});assert.ok(two.items.some(x=>x.threats.length===2));assert.ok(two.items.every((x,i,a)=>i===0||a[i-1].threats.length>=x.threats.length));
+assert.throws(()=>advisor.recommend({...base,threats:['unknown']}));assert.throws(()=>advisor.recommend({...base,inventory:['bad']}));assert.throws(()=>advisor.recommend({...base,budget:-1}));assert.throws(()=>advisor.recommend({...base,stage:'unknown'}));assert.equal(advisor.recommend({...base,threats:[]}).items.length,0);
+const missing=advisor.recommend({...base,items:items.filter(x=>x.id!==first.id)});assert.ok(missing.missing.includes(first.name));
+const parent=items.find(i=>i.upgrades.length&&items.some(x=>x.id===i.upgrades[0]));assert.throws(()=>advisor.recommend({...base,inventory:[parent.id,parent.upgrades[0]]}));
+console.log('PASS: existing editorial guides, stable ordering, multi-threat, budget, inventory, missing data and invalid inputs.');
