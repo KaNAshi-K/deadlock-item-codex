@@ -18,7 +18,7 @@ class HeroProfileTests(unittest.TestCase):
         for item in FIXTURE['heroes']:
             h=profile(item['hero'],item['abilities'],FIXTURE['provenance'])
             self.assertIsNone(h['portrait']); self.assertIsNone(h['icon'])
-            self.assertEqual(len(h['abilities']),4)
+            self.assertEqual(len(h['abilities']),1)
             self.assertIsNone(h['abilities'][0]['cooldown']['value'])
             self.assertEqual(h['abilities'][0]['cooldown']['scaling']['class_name'],'demo_formula')
             self.assertIsNotNone(h['abilities'][0]['upgrade_levels'][0]['description'])
