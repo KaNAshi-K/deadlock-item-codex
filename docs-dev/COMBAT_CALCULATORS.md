@@ -1,0 +1,11 @@
+# Hypothetical combat calculator
+
+This static local preview illustrates arithmetic. All combat inputs are manually entered fictional values. Existing saved Build Lab builds, catalog item counts and listed costs, and synthetic hero names are shown for context only; no item or hero stats are applied. The comparison is between two manually defined scenarios, not a prediction of either saved build's combat performance. No game formulas or unqualified hero data are published as validated calculations.
+
+The explicitly hypothetical model defines `remaining = (1 - resistanceA) * (1 - resistanceB)`, `hit = baseDamage * multiplier * remaining`, `DPS = hit * hitsPerSecond`, `effectiveHealth = health / remaining`, and `ability = (base + coefficient * power) * remaining`. Resistances are entered as percentages. Values are calculated at full floating-point precision and displayed to three decimals; that is a UI convention, not a claim about game rounding. Inputs are required, finite and bounded. Unsupported reloads, shields, healing, conditional effects, penetration, unknown stacking or scaling suppress the entire result when selected. The model assumes a single damage type, constant rate, no misses, no decay and no conditional mechanics. It cannot determine whether a user has omitted an effect.
+
+## Evidence and limits
+
+The project's [client verification](CLIENT_VERIFICATION.md) validated three cooldown displays across different client builds; it did not validate combat formulas. Community sources describe [resistance and effective health](https://deadlock.wiki/Damage_Resistance) and [spirit scaling](https://deadlock.wiki/Spirit_Power), but neither source qualifies item-specific interactions, rounding, coefficients or the complete current game model for this project. The synthetic choices above are explicit assumptions; even a similar general formula should not be treated as verified for every situation or patch. A production game calculator requires same-client controlled experiments, explicit stat units, stacking rules and revision/patch provenance, and clearance of data rights.
+
+Run `node tests/combat_model.test.cjs`, the existing integrated browser test, and the full project regression suite. No production files or storage keys are modified; saved-build loading is read-only and corrupted data remains untouched.
