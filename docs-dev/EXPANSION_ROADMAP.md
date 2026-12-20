@@ -16,3 +16,7 @@ Production file parity and a browser smoke test passed; baseline tests passed on
 ## Phase 6B development
 
 The local Build Lab adds item comparison, explicitly ordered staged purchase plans, synthetic ability progression and saved-build comparison. Version 1 browser builds migrate non-destructively to version 2; no share/import feature is implemented. Phase 6C remains separate. Current-patch source accuracy, rights, actual inventory rules, production packaging and accessibility audits remain release gates.
+
+## Phase 6C development
+
+The local Build Lab adds bounded static shared links, preview-first JSON import/export and collection backup/restore. Links and backups do not establish licensing or game-data accuracy. Missing references and catalog mismatches block import while preserving exportable previews. Release still requires rights clearance, production packaging and a broader accessibility audit. Phase 7 remains separate.
