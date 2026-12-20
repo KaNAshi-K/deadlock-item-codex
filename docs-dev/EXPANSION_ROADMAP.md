@@ -44,3 +44,7 @@ A private, checksum-linked snapshot refresh and synthetic patch/meta dashboard a
 ## Phase 11 — interactive map and Learning Center
 
 Local previews provide a fictional navigable map and evidence-labeled, searchable learning topics. Real map coordinates, gameplay claims and asset publication remain unqualified. See MAP_LEARNING.md.
+
+## Phases 12B–12F — audit-driven remediation
+
+12B: storage safety, private-data publication controls and existing-release rights review. 12C: static integration, accessibility and performance. 12D: private automation, provenance, source quality and recovery. 12E: independently qualified gameplay content and statistical models. 12F: independent release review and explicit owner approval. Priorities, evidence and acceptance gates are in PLATFORM_AUDIT.md; no production release is authorized by this roadmap.
