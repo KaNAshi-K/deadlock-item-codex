@@ -24,3 +24,7 @@ The local Build Lab adds bounded static shared links, preview-first JSON import/
 ## Phase 7A — analytics prototype
 
 An offline synthetic ranking preview and deterministic observed-selection, win-rate and Wilson lower-bound engine are under review. Real-data publication remains blocked by source rights, incomplete coverage, revision and patch attribution, and uncalibrated thresholds. See BUILD_ANALYTICS.md.
+
+## Phase 7B — top builds preview
+
+Synthetic roster-wide top-ten views, explicit badge cohorts, Build Lab preview links and a fail-closed real-data publication boundary are under review. Historical private sensitivity evidence and release blockers are recorded in TOP_BUILDS.md.

@@ -1,4 +1,5 @@
 import copy
+from pathlib import Path
 import unittest
 from scripts.data_engine.normalize import normalize_build_stats
 from scripts.data_engine.ranking import rank_builds
@@ -41,6 +42,21 @@ class RankingTests(unittest.TestCase):
         path=Path('analytics-preview/demo.json'); before=path.read_bytes()
         subprocess.run([sys.executable,'-m','scripts.generate_analytics_demo'],check=True)
         self.assertEqual(before,path.read_bytes())
+    def test_publication_gate_and_roster(self):
+        import json
+        from scripts.data_engine.publication import require_demo_publication, PublicationBlocked
+        require_demo_publication('synthetic')
+        for kind in ('real', None, True, 'qualified'):
+            with self.assertRaises(PublicationBlocked): require_demo_publication(kind)
+        data=json.loads(Path('analytics-preview/demo.json').read_text(encoding='utf-8-sig'))
+        self.assertTrue(data['demo'])
+        self.assertEqual(len(data['heroes']), len(json.loads(Path('hero-preview/heroes.json').read_text(encoding='utf-8-sig'))['heroes']))
+        for hero in data['heroes']:
+            for cohort in hero['cohorts'].values():
+                for method in ('popularity','observed_win_rate','adjusted'):
+                    self.assertLessEqual(len(cohort[method]),10)
+                    self.assertTrue(all(x['matches'] >= 20 for x in cohort[method]))
+                self.assertIsNone(cohort['coverage'])
     def test_cohort_badge_and_determinism(self):
         a,b=row(1,10,10),row(2,10,10,badge=80)
         self.assertEqual([x['build_id'] for x in run([a,b])['adjusted']],[1])
