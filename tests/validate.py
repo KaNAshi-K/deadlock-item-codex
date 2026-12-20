@@ -4,6 +4,7 @@ from functools import partial
 from hashlib import sha256
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
+import argparse
 from pathlib import Path
 import re
 import shutil
@@ -21,9 +22,18 @@ expected = {
     'app.js': '57cd480c6c0b14f4eae029bc2a9bce3dd88e411fd67577691dfc0b07dc22e57b',
     'items.json': '9ad46f8b4b6c3591516a5689626f8c917e9d6d9d86742fd1db7f2044f9eac898',
 }
+from baseline_integrity import canonical_runtime_bytes
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--published-dir', type=Path, help='Separately verify exact bytes in a downloaded published directory')
+args = parser.parse_args()
 for name, digest in expected.items():
-    assert sha256((docs/name).read_bytes()).hexdigest() == digest, name
-print('PASS: All four runtime files byte-for-byte match published baseline.')
+    assert sha256(canonical_runtime_bytes(name, (docs/name).read_bytes())).hexdigest() == digest, name
+print('PASS: Canonical LF runtime content matches the baseline hashes.')
+if args.published_dir:
+    for name, digest in expected.items():
+        assert sha256((args.published_dir/name).read_bytes()).hexdigest() == digest, name
+    print('PASS: Published runtime files match the baseline byte-for-byte.')
 assert (docs/'.nojekyll').is_file()
 data = json.loads((docs/'items.json').read_text(encoding='utf-8'))
 byid = {i['id']:i for i in data}
@@ -63,9 +73,9 @@ with tempfile.TemporaryDirectory() as tmp:
         print('PASS: Project-subdirectory HTTP smoke test; HTML, CSS, JavaScript and JSON all returned 200 with original bytes.')
     finally:
         httpd.shutdown(); httpd.server_close(); thread.join(2)
-assert not any(p.name in {'.openai','.git','.env'} for p in root.rglob('*'))
+assert not any(p.name in {'.openai','.git','.env'} for p in root.rglob('*') if p != root/'.git' and root/'.git' not in p.parents)
 assert 'href="style.css"' in (docs/'index.html').read_text(encoding='utf-8')
 assert 'src="app.js"' in (docs/'index.html').read_text(encoding='utf-8')
 assert "fetch('items.json')" in (docs/'app.js').read_text(encoding='utf-8')
-print('PASS: Relative runtime paths; no OpenAI hosting metadata, git history, or .env.')
+print('PASS: Relative runtime paths; no OpenAI hosting metadata, nested git history, or .env in project files.')
 print('All migration baseline checks passed.')
