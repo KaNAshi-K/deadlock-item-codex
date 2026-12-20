@@ -48,3 +48,7 @@ Local previews provide a fictional navigable map and evidence-labeled, searchabl
 ## Phases 12B–12F — audit-driven remediation
 
 12B: storage safety, private-data publication controls and existing-release rights review. 12C: static integration, accessibility and performance. 12D: private automation, provenance, source quality and recovery. 12E: independently qualified gameplay content and statistical models. 12F: independent release review and explicit owner approval. Priorities, evidence and acceptance gates are in PLATFORM_AUDIT.md; no production release is authorized by this roadmap.
+
+### 12C local candidate
+
+The local-only allowlisted candidate and its integrity tests are under review. Existing item-content rights and the manual accessibility, cross-engine and release gates remain open; see RELEASE_CANDIDATE.md.

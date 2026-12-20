@@ -80,3 +80,7 @@ The [latest Linux workflow](https://github.com/KaNAshi-K/deadlock-item-codex/act
 ## Phase 12B status — fixes under review
 
 The former Build Lab storage-write finding is addressed in the Phase 12B branch with rollback on failed mutation writes, recovery retry behavior and quota-failure browser tests. The artifact checker now uses an explicit, separately pinned provenance registry and staged/working checks; it detects the audited build-stat and false-demo examples. This substantially reduces accidental publication risk but does not detect every disguised or embedded dataset, prove provenance or grant rights. Manual review and private storage remain mandatory. Existing public-content choices and unsent permission drafts are in [PUBLIC_CONTENT_DECISION.md](PUBLIC_CONTENT_DECISION.md). Release remains blocked pending owner and rights decisions.
+
+## Phase 12C status — local candidate under review
+
+A deterministic, allowlisted local static candidate and integrity verifier are implemented. The candidate retains existing unqualified item data and is not authorized for publication. Keyboard focus, reduced motion, accessibility-tree/name smoke checks, representative contrast and Chrome/Edge responsive checks passed; actual screen-reader testing, Firefox/Safari, comprehensive WCAG review and release/rollback execution remain outstanding. See [RELEASE_CANDIDATE.md](RELEASE_CANDIDATE.md).
