@@ -49,7 +49,7 @@ SOURCES = ['analytics-preview/analytics.css',
 import argparse
 import hashlib
 import json
-from pathlib import Path
+from pathlib import Path,PurePosixPath
 import subprocess
 from .check_private_data import check
 
@@ -132,28 +132,50 @@ def build(output):
     return manifest
 
 
-def verify(output):
+def verify_sealed(output,seal):
     root=_outside(output)
-    if root.is_symlink() or not root.is_dir():raise ValueError('Invalid preview directory')
-    manifest=json.loads((root/MANIFEST).read_text(encoding='utf-8'))
-    allowed=set(SOURCES)|set(GENERATED)
-    if set(manifest)!={'format','publication','item_catalog','max_file_bytes','max_total_bytes','files'} or manifest.get('format')!='deadlock-local-preview-v1' or manifest.get('publication')!='not-authorized' or manifest.get('item_catalog')!='existing-unqualified-build-6913' or manifest.get('max_file_bytes')!=MAX_FILE or manifest.get('max_total_bytes')!=MAX_TOTAL or not isinstance(manifest.get('files'),dict) or set(manifest['files'])!=allowed:raise ValueError('Invalid preview manifest')
+    if not root.is_dir() or not isinstance(seal,str) or len(seal)!=64 or any(c not in '0123456789abcdef' for c in seal):raise ValueError('Invalid preview directory or seal')
+    mp=root/MANIFEST
+    if mp.is_symlink() or not mp.is_file() or mp.stat().st_size>1024*1024:raise ValueError('Invalid preview manifest')
+    manifest_bytes=mp.read_bytes()
+    if _hash(manifest_bytes)!=seal:raise ValueError('Manifest seal mismatch')
+    manifest=json.loads(manifest_bytes)
+    if set(manifest)!={'format','publication','item_catalog','max_file_bytes','max_total_bytes','files'} or manifest.get('format')!='deadlock-local-preview-v1' or manifest.get('publication')!='not-authorized' or manifest.get('item_catalog')!='existing-unqualified-build-6913' or manifest.get('max_file_bytes')!=MAX_FILE or manifest.get('max_total_bytes')!=MAX_TOTAL or not isinstance(manifest.get('files'),dict):raise ValueError('Invalid preview manifest')
+    allowed=set(manifest['files'])
+    if not allowed or len(allowed)>1000 or MANIFEST in allowed:raise ValueError('Invalid artifact list')
+    for name in allowed:
+        if not isinstance(name,str) or not name or '\\' in name or ':' in name:raise ValueError('Invalid artifact path')
+        part=PurePosixPath(name)
+        if part.is_absolute() or str(part)!=name or any(x in ('.','..') for x in part.parts):raise ValueError('Invalid artifact path')
     actual=set()
     for path in root.rglob('*'):
         if path.is_symlink():raise ValueError('Symlink forbidden')
         if path.is_file():actual.add(path.relative_to(root).as_posix())
     if actual!=allowed|{MANIFEST}:raise ValueError('Unexpected or missing preview files')
-    expected={name:_transform(name,_reviewed_source(name)) for name in SOURCES};expected.update(GENERATED)
-    total=0
+    total=0;largest=0
     for name in sorted(allowed):
-        data=(root/name).read_bytes();entry=manifest['files'][name];total+=len(data)
-        if data!=expected[name] or len(data)>MAX_FILE or entry!={'bytes':len(data),'sha256':_hash(data)}:raise ValueError('Preview integrity failure: '+name)
+        path=root/name
+        if path.stat().st_size>MAX_FILE:raise ValueError('Preview performance budget exceeded')
+        data=path.read_bytes();entry=manifest['files'][name];total+=len(data);largest=max(largest,len(data))
+        if entry!={'bytes':len(data),'sha256':_hash(data)}:raise ValueError('Preview integrity failure: '+name)
     if total>MAX_TOTAL:raise ValueError('Preview performance budget exceeded')
-    return {'files':len(allowed),'bytes':total,'max_file_bytes':max((root/name).stat().st_size for name in allowed)}
+    return {'files':len(allowed),'bytes':total,'max_file_bytes':largest,'manifest_sha256':seal}
+
+
+def verify(output):
+    root=_outside(output);manifest_path=root/MANIFEST
+    if manifest_path.is_symlink() or not manifest_path.is_file() or manifest_path.stat().st_size>1024*1024:raise ValueError('Invalid preview manifest')
+    manifest_bytes=manifest_path.read_bytes();result=verify_sealed(root,_hash(manifest_bytes));manifest=json.loads(manifest_bytes)
+    allowed=set(SOURCES)|set(GENERATED)
+    if set(manifest['files'])!=allowed:raise ValueError('Invalid preview manifest')
+    expected={name:_transform(name,_reviewed_source(name)) for name in SOURCES};expected.update(GENERATED)
+    for name in sorted(allowed):
+        if (root/name).read_bytes()!=expected[name]:raise ValueError('Preview differs from staged sources: '+name)
+    return result
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',required=True,type=Path);p.add_argument('--verify',action='store_true');args=p.parse_args()
-    result=verify(args.output) if args.verify else build(args.output)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',required=True,type=Path);group=p.add_mutually_exclusive_group();group.add_argument('--verify',action='store_true');group.add_argument('--verify-sealed',metavar='MANIFEST_SHA256');args=p.parse_args()
+    result=verify_sealed(args.output,args.verify_sealed) if args.verify_sealed else verify(args.output) if args.verify else build(args.output)
     print(json.dumps(result,sort_keys=True))
 if __name__=='__main__':main()
