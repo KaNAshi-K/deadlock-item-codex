@@ -11,3 +11,8 @@ Dependencies: rights and reliable patch identity precede publishing; verified bu
 ## Recovery progress, 2026-12-20
 
 Production file parity and a browser smoke test passed; baseline tests passed on an LF-normalized Git archive, while the Windows checkout hash test failed on CRLF conversion. A three-hero seven-day API sample and four offline probe tests ran successfully. Finish measuring match inclusion, selected-guide vs purchase discrepancies, historical revisions, exact patch identity, player-level ranks and verifiable professional use before claiming qualification. Complete rights clearance before publishing data. Existing production files remain unchanged.
+
+
+## Phase 6B development
+
+The local Build Lab adds item comparison, explicitly ordered staged purchase plans, synthetic ability progression and saved-build comparison. Version 1 browser builds migrate non-destructively to version 2; no share/import feature is implemented. Phase 6C remains separate. Current-patch source accuracy, rights, actual inventory rules, production packaging and accessibility audits remain release gates.
