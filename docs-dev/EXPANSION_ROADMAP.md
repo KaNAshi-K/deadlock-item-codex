@@ -7,3 +7,7 @@
 5. **Owner review and staged implementation.** Decide which content is legally and statistically fit for use. Only then add features, user-facing attribution and schedule. Test accessibility, existing search, counters, item details, favorites and relative Pages paths. Deploy only with separately authorized release.
 
 Dependencies: rights and reliable patch identity precede publishing; verified build selection and revision history precede build rankings; observed player-match joins precede leaderboard claims. One-hour leaderboard updates and hourly analytics cache are source documentation, not guaranteed freshness. Proposed daily jobs and patch-triggered manual refresh are initial estimates pending measurement. No paid services are required by the proposed architecture.
+
+## Recovery progress, 2026-12-20
+
+Production file parity and a browser smoke test passed; baseline tests passed on an LF-normalized Git archive, while the Windows checkout hash test failed on CRLF conversion. A three-hero seven-day API sample and four offline probe tests ran successfully. Finish measuring match inclusion, selected-guide vs purchase discrepancies, historical revisions, exact patch identity, player-level ranks and verifiable professional use before claiming qualification. Complete rights clearance before publishing data. Existing production files remain unchanged.
