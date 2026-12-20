@@ -6,3 +6,5 @@ __pycache__/
 private-source/
 .DS_Store
 Thumbs.db
+private-data/
+*.private.json

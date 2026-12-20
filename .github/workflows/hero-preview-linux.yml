@@ -18,6 +18,7 @@ jobs:
           node-version: '24'
       - name: Python baseline and fixtures
         run: |
+          python3 scripts/check_private_data.py
           python3 tests/validate.py
           python3 -m unittest discover -s tests -p 'test_*.py' -v
       - name: JavaScript item and hero browser tests
@@ -28,3 +29,4 @@ jobs:
           export CHROME_PATH="$(command -v google-chrome || command -v chromium || true)"
           if [ -z "$CHROME_PATH" ]; then echo 'Chrome unavailable; browser test cannot run'; exit 1; fi
           node tests/hero_browser.test.cjs
+          node tests/integrated_browser.test.cjs

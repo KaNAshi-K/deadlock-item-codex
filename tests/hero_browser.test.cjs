@@ -17,7 +17,7 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
     async function screenshot(name){if(!process.env.HERO_SCREENSHOT_DIR)return;const r=await call('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(process.env.HERO_SCREENSHOT_DIR,name),Buffer.from(r.data,'base64'))}
     await call('Page.enable');await call('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});
     const start=Date.now();await call('Page.navigate',{url:process.env.HERO_PREVIEW_URL||'http://127.0.0.1:8765/deadlock-item-codex/hero-preview/'});
-    for(let i=0;i<100;i++){if(await ev("document.querySelectorAll('.hero-card').length>0"))break;await delay(100)}
+    let ready=false;for(let i=0;i<100;i++){if(await ev("document.querySelectorAll('.hero-card').length>0")){ready=true;break}await delay(100)}if(!ready)throw Error('Hero preview failed to load; start the local server');
     const loadMs=Date.now()-start;
     const initial=await ev("({cards:document.querySelectorAll('.hero-card').length,total:Number(document.querySelector('#total-count').textContent),overflow:document.documentElement.scrollWidth>innerWidth,href:document.querySelector('a.nav').getAttribute('href')})");
     assert.equal(initial.cards,12);assert.ok(initial.total>12);assert.equal(initial.overflow,false);assert.equal(initial.href,'../docs/index.html');

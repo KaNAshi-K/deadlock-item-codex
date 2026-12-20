@@ -4,11 +4,11 @@ from collections import Counter
 from datetime import datetime, timezone
 import json
 from pathlib import Path
-import tempfile
 import time
 from .hero_profile import profile
 from .http import Client
 from .snapshot import Store
+from .storage import private_root
 from .validation import SchemaError, positive_id
 
 
@@ -106,9 +106,10 @@ def acquire(client, store, sleep=time.sleep):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--store', default=str(Path(tempfile.gettempdir()) / 'deadlock-full-roster-private'))
+    parser.add_argument('--store', default=None, help='Override the private snapshot directory')
     args = parser.parse_args()
-    print(json.dumps(acquire(Client(), Store(args.store)), indent=2))
+    store = Path(args.store) if args.store else private_root() / 'roster'
+    print(json.dumps(acquire(Client(), Store(store)), indent=2))
 
 
 if __name__ == '__main__':
