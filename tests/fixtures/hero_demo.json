@@ -1,0 +1,360 @@
+{
+  "provenance": {
+    "source": "Synthetic demonstration data",
+    "retrieved_at_utc": "2026-01-01T00:00:00Z",
+    "source_version": null
+  },
+  "heroes": [
+    {
+      "hero": {
+        "id": 1,
+        "name": "Infernus",
+        "description": {
+          "lore": null,
+          "role": null,
+          "playstyle": null
+        },
+        "images": {},
+        "starting_stats": {
+          "max_health": {
+            "value": null,
+            "display_stat_name": "Health"
+          },
+          "max_move_speed": {
+            "value": null,
+            "display_stat_name": "Move speed"
+          }
+        },
+        "scaling_stats": {}
+      },
+      "abilities": [
+        {
+          "type": "ability",
+          "id": 100001,
+          "name": "Demo ability 1",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        },
+        {
+          "type": "ability",
+          "id": 100002,
+          "name": "Demo ability 2",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        },
+        {
+          "type": "ability",
+          "id": 100003,
+          "name": "Demo ability 3",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        },
+        {
+          "type": "ability",
+          "id": 100004,
+          "name": "Demo ability 4",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "hero": {
+        "id": 3,
+        "name": "Vindicta",
+        "description": {
+          "lore": null,
+          "role": null,
+          "playstyle": null
+        },
+        "images": {},
+        "starting_stats": {
+          "max_health": {
+            "value": null,
+            "display_stat_name": "Health"
+          },
+          "max_move_speed": {
+            "value": null,
+            "display_stat_name": "Move speed"
+          }
+        },
+        "scaling_stats": {}
+      },
+      "abilities": [
+        {
+          "type": "ability",
+          "id": 300001,
+          "name": "Demo ability 1",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        },
+        {
+          "type": "ability",
+          "id": 300002,
+          "name": "Demo ability 2",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        },
+        {
+          "type": "ability",
+          "id": 300003,
+          "name": "Demo ability 3",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        },
+        {
+          "type": "ability",
+          "id": 300004,
+          "name": "Demo ability 4",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "hero": {
+        "id": 11,
+        "name": "Dynamo",
+        "description": {
+          "lore": null,
+          "role": null,
+          "playstyle": null
+        },
+        "images": {},
+        "starting_stats": {
+          "max_health": {
+            "value": null,
+            "display_stat_name": "Health"
+          },
+          "max_move_speed": {
+            "value": null,
+            "display_stat_name": "Move speed"
+          }
+        },
+        "scaling_stats": {}
+      },
+      "abilities": [
+        {
+          "type": "ability",
+          "id": 1100001,
+          "name": "Demo ability 1",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        },
+        {
+          "type": "ability",
+          "id": 1100002,
+          "name": "Demo ability 2",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        },
+        {
+          "type": "ability",
+          "id": 1100003,
+          "name": "Demo ability 3",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        },
+        {
+          "type": "ability",
+          "id": 1100004,
+          "name": "Demo ability 4",
+          "description": {
+            "desc": "Placeholder description; gameplay data is not included.",
+            "t1_desc": "Example upgrade description. This is demo content."
+          },
+          "properties": {
+            "AbilityCooldown": {
+              "value": null,
+              "postfix": "s",
+              "scale_function": {
+                "class_name": "demo_formula"
+              }
+            }
+          },
+          "upgrades": [
+            {
+              "property_upgrades": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
