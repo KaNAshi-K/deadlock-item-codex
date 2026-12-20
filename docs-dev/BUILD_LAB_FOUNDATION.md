@@ -1,0 +1,21 @@
+# Build Lab foundation
+
+This is a local-only, static prototype. Start `python -m http.server 8765 --bind 127.0.0.1 --directory ..` from the repository root, and open `http://127.0.0.1:8765/deadlock-item-codex/integrated-preview/#build-lab`. Existing item files and the deployed `docs/` site are unchanged. PR #2 was merged into the Phase 4 branch **after** PR #1 was merged to main, so its merge commit is included in this development branch; it was not present in main at the start of this work.
+
+## Data, calculation and limits
+
+The planner reads the existing `docs/items.json` (build 6913) and synthetic `hero-preview/heroes.json`; it does not copy or publish new API or Valve content. Item values and icon rights remain under [publication review](PUBLICATION_DECISION.md). Hero choices are synthetic placeholders. Search, category filters, details, add/remove, names and saved plans are local.
+
+The displayed total and category totals sum the listed catalog prices of the currently selected final items. A single-component upgrade explicitly replaces its selected component; its displayed incremental amount is listed target price minus listed component price, and only the target remains in the total. The planner disallows duplicate IDs and simultaneous selection of an item and any ancestor/descendant to prevent double-counting. These are **prototype constraints**, not assertions about every in-game purchase/sale path. Multi-component items can be selected as standalone catalog entries, but actual purchase price and upgrade behavior are flagged as unverified, and the planner does not automatically consume or calculate multi-component upgrades. No sell refunds, purchase history, combat, scaling, active-item cap, slot cap or flex-slot unlocks are calculated.
+
+Recent community documentation describes nine universal starting slots and three unlockable extra slots, a maximum of four active items, and component discounts ([Deadlock Wiki](https://deadlock.wiki/Shop), [Deadlock Guru](https://deadlock.guru/guides/items/shop/)). Older sources describe category-specific slots, demonstrating that rules change. Multi-component sources conflict about costs and purchase behavior ([wiki Leech](https://deadlock.wiki/Leech), [Deadlock Shop](https://deadlockshop.app/items/leech/)); these reports are not a same-build in-game verification. The planner therefore does not enforce slot or active limits or treat ambiguous multi-component prices as verified. Do not equate listed total with the cost of a real match purchase sequence.
+
+## Browser persistence and safety
+
+Builds use a versioned `deadlock-codex-builds-v1` localStorage key, separate from the existing item favorites. Multiple builds can be created, renamed, duplicated, deleted and reloaded; resetting items leaves the build itself intact. If saved data is malformed, it is not overwritten automatically. An explicit recovery action first stores the original string under the separate `deadlock-codex-builds-v1.corrupt-backup` key and then resets; if a backup already exists, it refuses to replace it. Browser storage can be unavailable or cleared, and is not a cloud backup. The private roster snapshots remain outside Git and are not used by this UI.
+
+`build-lab/engine.js` handles validation and catalog calculations, `state.js` handles build operations, `store.js` handles schema and recovery, and `app.js` renders the UI with text-only DOM insertion. Static URLs are relative and no backend is required. The integrated shell remains an iframe-based local preview requiring production packaging and accessibility review before any release.
+
+## Tests
+
+`node tests/build_lab.test.cjs` covers cost, direct upgrade, ancestor conflicts, duplicates, unknown records and persistence recovery. With the local server running, `node tests/build_lab_browser.test.cjs` exercises search, adding, upgrade differences, item details, duplicate/reload/removal, malformed storage and responsive layouts. The existing Python, item and hero suites remain applicable. Desktop and mobile screenshots use invented item names, values and hero data; no new API data is committed. A full screen-reader audit and same-build inventory verification remain open.
