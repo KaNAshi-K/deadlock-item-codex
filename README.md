@@ -32,9 +32,11 @@ Python is required only for maintenance/preview/testing; Node.js is required onl
 
 When a new patch lands, retrieve the new source snapshot independently from Deadlock API, then run `python scripts/prepare_source_snapshot.py PATH_TO_FULL_API_EXPORT`. Review additions, removals, rebalances, item names, summaries and counter guide names before updating the fixed 156-item validation expectations and build number. Do not label a new patch current until it has been verified.
 
-## GitHub Pages deployment (not authorized yet)
+## GitHub Pages status and release
 
-This public repository is prepared for GitHub Pages but the application has not been deployed. After owner approval and disclosure/redistribution checks, configure GitHub Settings → Pages → Deploy from a branch → main → /docs. Expected address: https://kanashi-k.github.io/deadlock-item-codex/. No custom workflow, domain, backend or paid server is needed. The full private-source backup is excluded from this repository.
+The existing Item Codex is publicly served at https://kanashi-k.github.io/deadlock-item-codex/ from `main/docs`. The Phase 12A audit verified the four production runtime files against main on 2026-12-20. The integrated platform previews live outside `docs/` and are not part of that site. Existing publication does not establish rights clearance; item data, labels and icon hotlinking remain under owner review.
+
+Do not treat this repository update as approval to deploy new features. A future release needs a reviewed, allowlisted static artifact, source and rights decisions, validation, rollback and explicit owner authorization. Changes merged to `main/docs` can affect the live site.
 
 ## External dependencies and privacy
 
