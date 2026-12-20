@@ -40,3 +40,7 @@ A static arithmetic preview compares user-supplied synthetic scenarios. The real
 ## Phase 10 — patch and meta tracking
 
 A private, checksum-linked snapshot refresh and synthetic patch/meta dashboard are under review. Reported patch IDs are not causal attribution, and real-data publication remains unqualified. See PATCH_META_TRACKING.md.
+
+## Phase 11 — interactive map and Learning Center
+
+Local previews provide a fictional navigable map and evidence-labeled, searchable learning topics. Real map coordinates, gameplay claims and asset publication remain unqualified. See MAP_LEARNING.md.
