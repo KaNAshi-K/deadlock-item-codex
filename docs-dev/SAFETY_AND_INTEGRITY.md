@@ -1,0 +1,13 @@
+# Safety and integrity controls
+
+## Transactional browser mutations
+
+Every normal Build Lab edit uses the shared `run` path: snapshot current state, apply the requested mutation, validate and save, then render. If validation or the browser storage write fails, restore the previous in-memory state, rerender it, and show a failure message. The upgrade success message appears only after save succeeds. Advanced comparison adds, purchase/ability plans and build edits use this path. Portable import already validates and saves the candidate before replacing memory. Browser storage's `setItem` operation is assumed atomic; external browser clearing, crashes and concurrent tabs remain outside that guarantee.
+
+Corrupt data is backed up before replacement. If backup succeeds but replacement fails, the original remains and retry can use the same backup; a different existing backup is never overwritten. Import replacement follows the same retry rule. The v1 migration preserves its original key. Test with `node tests/storage_fail_browser.test.cjs` while the local server is running; it injects `QuotaExceededError` in an isolated browser profile and covers ordinary, advanced, import, recovery and migration paths.
+
+## Artifact and provenance gate
+
+`scripts/artifact_registry.py` explicitly lists currently tracked data-bearing files, their SHA-256 digest and provenance category: `synthetic`, `project-editorial`, `project-configuration`, or `existing-unqualified`. Existing membership records a baseline, **not permission**. Text digests normalize CRLF to LF; binary digests are byte-exact. `python scripts/check_private_data.py` checks the Git index **and** working files, rejects unregistered data files and unknown file types, invalid provenance, changed content, malformed JSON, private-named paths and whole-file private-shaped JSON disguised as source. All artifact classifications and digests also require separate pins in the checker. A `demo: true` field alone is never authorization.
+
+Adding or updating an artifact requires documented provenance, explicit registry and, where applicable, synthetic-pin changes, plus owner review of the exact diff and redistribution rights. The workflow runs this check on the branch. Automated classification cannot prove that content is synthetic or licensed, identify secrets, detect every disguised or embedded record, or prevent a malicious change to the checker/registry. Review **all** staged files and release artifacts; keep raw and private data physically outside Git and CI artifacts. This control does not approve any new publication or clear already-public data.
