@@ -29,8 +29,8 @@ class StorageTests(unittest.TestCase):
 
  def test_env_override_and_reject_repository(self):
   with tempfile.TemporaryDirectory() as d:
-   with patch.dict('os.environ',{'DEADLOCK_CODEX_DATA_DIR':d}):self.assertEqual(private_root(),Path(d).resolve())
-  with patch.dict('os.environ',{'DEADLOCK_CODEX_DATA_DIR':str(Path(__file__).resolve().parents[1])}):
+   with patch('scripts.data_engine.storage.os.environ.get',return_value=d):self.assertEqual(private_root(),Path(d).resolve())
+  with patch('scripts.data_engine.storage.os.environ.get',return_value=str(Path(__file__).resolve().parents[1])):
    with self.assertRaises(ValueError):private_root()
 
 if __name__=='__main__':unittest.main()

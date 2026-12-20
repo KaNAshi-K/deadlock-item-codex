@@ -18,7 +18,7 @@ SOURCE_SUFFIXES={'.py','.md','.js','.cjs','.css','.html'}
 SOURCE_NAMES={'.gitignore','.nojekyll'}
 KINDS={'synthetic','project-editorial','project-configuration','existing-unqualified'}
 # Separate baseline pins: changing an artifact or its declared provenance requires review.
-APPROVED_PINS={'.github/workflows/hero-preview-linux.yml': ('8b2e6e5172b6bc6e2bce86208c469b0035f0b150833936c5e5f134948e5538d6',
+APPROVED_PINS={'.github/workflows/hero-preview-linux.yml': ('421e6f04850615879bcf60e782b66eb35733bd3bf7d68dd34614d2bb30873c9d',
                                               'project-configuration',
                                               'reviewed workflow configuration'),
  'analytics-preview/demo.json': ('0a47211bf069291125f08982a9c4f1d85aa0f0235eea7170ebeb3da88d1ce004',

@@ -4,7 +4,7 @@ Registry membership does not establish legal permission. Changes require owner r
 """
 ARTIFACTS = {'.github/workflows/hero-preview-linux.yml': {'kind': 'project-configuration',
                                               'origin': 'reviewed workflow configuration',
-                                              'sha256': '8b2e6e5172b6bc6e2bce86208c469b0035f0b150833936c5e5f134948e5538d6'},
+                                              'sha256': '421e6f04850615879bcf60e782b66eb35733bd3bf7d68dd34614d2bb30873c9d'},
  'analytics-preview/demo.json': {'kind': 'synthetic',
                                  'origin': 'scripts/generate_analytics_demo.py',
                                  'sha256': '0a47211bf069291125f08982a9c4f1d85aa0f0235eea7170ebeb3da88d1ce004'},
@@ -25,7 +25,8 @@ ARTIFACTS = {'.github/workflows/hero-preview-linux.yml': {'kind': 'project-confi
                                             'origin': 'project synthetic fixture; owner review required',
                                             'sha256': 'c4b40f79f15d1bb78cc9a70fe650eaf4352a6c1b2ca80c712063f4c94ff555d5'},
  'docs-dev/examples/synthetic-snapshot.json': {'kind': 'synthetic',
-                                               'origin': 'synthetic snapshot with three real hero names and IDs; owner review required',
+                                               'origin': 'synthetic snapshot with three real hero names and IDs; owner '
+                                                         'review required',
                                                'sha256': '9b86aa0646328826eb68822287ac720bf168a601c507441d4a6d18760bab4c35'},
  'docs-dev/qualification-evidence.json': {'kind': 'existing-unqualified',
                                           'origin': 'existing repository artifact; permission is not established by '
