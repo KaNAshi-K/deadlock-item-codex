@@ -1,0 +1,1196 @@
+{
+  "window_utc": [
+    "2026-12-13T09:00:00+00:00",
+    "2026-12-20T09:00:00+00:00"
+  ],
+  "requests": [
+    {
+      "url": "https://api.deadlock-api.com/v1/assets/heroes?only_active=true",
+      "requested_at_utc": "2026-12-20T09:41:26.799273+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 976513,
+      "clickhouse_compressed_bytes": null,
+      "label": "active roster",
+      "summary": {
+        "rows": 44
+      }
+    },
+    {
+      "label": "Infernus roster metadata",
+      "id": 1,
+      "name": "Infernus",
+      "player_selectable": true,
+      "disabled": false,
+      "hero_item_slots": 15,
+      "scaling_stat_fields": 0
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/assets/items/by-hero-id/1",
+      "requested_at_utc": "2026-12-20T09:41:28.845605+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 74490,
+      "clickhouse_compressed_bytes": null,
+      "label": "Infernus assets",
+      "summary": {
+        "rows": 5,
+        "types": {
+          "ability": 5
+        },
+        "assets": [
+          {
+            "id": 750371308,
+            "name": "Melee",
+            "property_count": 15,
+            "has_upgrades": false
+          },
+          {
+            "id": 1142270357,
+            "name": "Concussive Combustion",
+            "property_count": 22,
+            "has_upgrades": true
+          },
+          {
+            "id": 3516947824,
+            "name": "Flame Dash",
+            "property_count": 28,
+            "has_upgrades": true
+          },
+          {
+            "id": 491391007,
+            "name": "Napalm",
+            "property_count": 26,
+            "has_upgrades": true
+          },
+          {
+            "id": 1593133799,
+            "name": "Afterburn",
+            "property_count": 23,
+            "has_upgrades": true
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/builds?hero_id=1&limit=10&only_latest=true&sort_by=favorites&sort_direction=desc&start=0",
+      "requested_at_utc": "2026-12-20T09:41:29.740136+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 68398,
+      "clickhouse_compressed_bytes": null,
+      "label": "Infernus favorites page 0",
+      "summary": {
+        "rows": 10,
+        "builds": [
+          {
+            "build_id": 34235,
+            "version": 8,
+            "last_updated_timestamp": 1730616761,
+            "favorites": 31214,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 8975,
+            "version": 29,
+            "last_updated_timestamp": 1730250042,
+            "favorites": 27206,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 1443,
+            "version": 4,
+            "last_updated_timestamp": 1724539094,
+            "favorites": 15588,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 46778,
+            "version": 50,
+            "last_updated_timestamp": 1744539147,
+            "favorites": 15147,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 64404,
+            "version": 48,
+            "last_updated_timestamp": 1732707887,
+            "favorites": 11798,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 86987,
+            "version": 17,
+            "last_updated_timestamp": 1736720515,
+            "favorites": 10744,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 5336,
+            "version": 1,
+            "last_updated_timestamp": 1723838840,
+            "favorites": 9912,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 165760,
+            "version": 44,
+            "last_updated_timestamp": 1739253896,
+            "favorites": 9876,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 10982,
+            "version": 10,
+            "last_updated_timestamp": 1726994406,
+            "favorites": 7907,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 174588,
+            "version": 20,
+            "last_updated_timestamp": 1741030372,
+            "favorites": 7606,
+            "weekly_favorites": null
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/builds?hero_id=1&limit=10&only_latest=true&sort_by=favorites&sort_direction=desc&start=10",
+      "requested_at_utc": "2026-12-20T09:41:31.336934+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 70777,
+      "clickhouse_compressed_bytes": null,
+      "label": "Infernus favorites page 10",
+      "summary": {
+        "rows": 10,
+        "builds": [
+          {
+            "build_id": 13952,
+            "version": 2,
+            "last_updated_timestamp": 1724827925,
+            "favorites": 6677,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 81983,
+            "version": 26,
+            "last_updated_timestamp": 1730043495,
+            "favorites": 6204,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 105490,
+            "version": 40,
+            "last_updated_timestamp": 1731229430,
+            "favorites": 6153,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 69350,
+            "version": 8,
+            "last_updated_timestamp": 1771372731,
+            "favorites": 4237,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 191891,
+            "version": 18,
+            "last_updated_timestamp": 1743872149,
+            "favorites": 4189,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 282901,
+            "version": 9,
+            "last_updated_timestamp": 1760754436,
+            "favorites": 4129,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 114936,
+            "version": 19,
+            "last_updated_timestamp": 1732803175,
+            "favorites": 4027,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 91885,
+            "version": 27,
+            "last_updated_timestamp": 1728143613,
+            "favorites": 3841,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 176971,
+            "version": 18,
+            "last_updated_timestamp": 1742661488,
+            "favorites": 3788,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 201874,
+            "version": 23,
+            "last_updated_timestamp": 1744007432,
+            "favorites": 3304,
+            "weekly_favorites": null
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/hero-build-stats?hero_ids=1&max_unix_timestamp=1797757200&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:41:32.736954+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 59472,
+      "clickhouse_compressed_bytes": "3395466",
+      "label": "Infernus build stats all",
+      "summary": {
+        "rows": 613,
+        "top_by_matches": [
+          {
+            "hero_build_id": 256053,
+            "matches": 44311,
+            "wins": 22236,
+            "losses": 22075,
+            "players": 20387
+          },
+          {
+            "hero_build_id": 796204,
+            "matches": 28314,
+            "wins": 14195,
+            "losses": 14119,
+            "players": 13740
+          },
+          {
+            "hero_build_id": 234632,
+            "matches": 28219,
+            "wins": 13104,
+            "losses": 15115,
+            "players": 13868
+          }
+        ],
+        "sum_returned_matches": 313422
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/hero-build-stats?hero_ids=1&max_unix_timestamp=1797757200&min_average_badge=80&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:41:34.115079+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 3784,
+      "clickhouse_compressed_bytes": "1040912",
+      "label": "Infernus build stats average badge >= 80",
+      "summary": {
+        "rows": 39,
+        "top_by_matches": [
+          {
+            "hero_build_id": 256053,
+            "matches": 1464,
+            "wins": 654,
+            "losses": 810,
+            "players": 612
+          },
+          {
+            "hero_build_id": 796204,
+            "matches": 949,
+            "wins": 459,
+            "losses": 490,
+            "players": 454
+          },
+          {
+            "hero_build_id": 252284,
+            "matches": 724,
+            "wins": 331,
+            "losses": 393,
+            "players": 363
+          }
+        ],
+        "sum_returned_matches": 6588
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/ability-order-tree?hero_id=1&max_unix_timestamp=1797757200&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:41:35.856704+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 4065885,
+      "clickhouse_compressed_bytes": "53511098",
+      "label": "Infernus ability tree",
+      "summary": {
+        "rows": 14210,
+        "one_point_prefixes": [
+          {
+            "ability_id": 1593133799,
+            "matches": 466273,
+            "wins": 230080
+          },
+          {
+            "ability_id": 3516947824,
+            "matches": 13415,
+            "wins": 6512
+          },
+          {
+            "ability_id": 491391007,
+            "matches": 10474,
+            "wins": 4311
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/item-flow-stats?hero_ids=1&max_unix_timestamp=1797757200&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:41:45.283724+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 2393551,
+      "clickhouse_compressed_bytes": null,
+      "label": "Infernus item flow",
+      "summary": {
+        "summary": {
+          "wins": 240442,
+          "losses": 248848,
+          "matches": 489290,
+          "players": 195833,
+          "total_kills": 3618104,
+          "total_deaths": 3370112,
+          "total_assists": 5340302,
+          "avg_net_worth": 42997.14955547835,
+          "avg_duration_s": 2212.380577980339
+        },
+        "baseline": {
+          "wins": 240442,
+          "losses": 248848,
+          "matches": 489290,
+          "players": 195833,
+          "total_kills": 3618104,
+          "total_deaths": 3370112,
+          "total_assists": 5340302,
+          "avg_net_worth": 42997.14955547835,
+          "avg_duration_s": 2212.380577980339
+        },
+        "reached_per_column": [
+          488532,
+          487090,
+          470329,
+          342275
+        ],
+        "nodes": 561,
+        "edges": 21786,
+        "top_nodes_by_phase": [
+          {
+            "column": 0,
+            "item_id": 968099481,
+            "matches": 378639,
+            "wins": 186876
+          },
+          {
+            "column": 1,
+            "item_id": 876563814,
+            "matches": 286965,
+            "wins": 142504
+          },
+          {
+            "column": 2,
+            "item_id": 3005970438,
+            "matches": 192419,
+            "wins": 103781
+          },
+          {
+            "column": 3,
+            "item_id": 2519598785,
+            "matches": 138853,
+            "wins": 71486
+          }
+        ]
+      }
+    },
+    {
+      "label": "Vindicta roster metadata",
+      "id": 3,
+      "name": "Vindicta",
+      "player_selectable": true,
+      "disabled": false,
+      "hero_item_slots": 15,
+      "scaling_stat_fields": 1
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/assets/items/by-hero-id/3",
+      "requested_at_utc": "2026-12-20T09:41:48.708051+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 36782,
+      "clickhouse_compressed_bytes": null,
+      "label": "Vindicta assets",
+      "summary": {
+        "rows": 5,
+        "types": {
+          "ability": 5
+        },
+        "assets": [
+          {
+            "id": 1619999260,
+            "name": "Melee",
+            "property_count": 15,
+            "has_upgrades": false
+          },
+          {
+            "id": 537527508,
+            "name": "Stake",
+            "property_count": 21,
+            "has_upgrades": true
+          },
+          {
+            "id": 1796564033,
+            "name": "Flight",
+            "property_count": 25,
+            "has_upgrades": true
+          },
+          {
+            "id": 2048438176,
+            "name": "Crow Familiar",
+            "property_count": 25,
+            "has_upgrades": true
+          },
+          {
+            "id": 775377419,
+            "name": "Assassinate",
+            "property_count": 26,
+            "has_upgrades": true
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/builds?hero_id=3&limit=10&only_latest=true&sort_by=favorites&sort_direction=desc&start=0",
+      "requested_at_utc": "2026-12-20T09:41:49.586962+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 76542,
+      "clickhouse_compressed_bytes": null,
+      "label": "Vindicta favorites page 0",
+      "summary": {
+        "rows": 10,
+        "builds": [
+          {
+            "build_id": 1299,
+            "version": 3,
+            "last_updated_timestamp": 1727827834,
+            "favorites": 70560,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 17263,
+            "version": 6,
+            "last_updated_timestamp": 1727776202,
+            "favorites": 66322,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 28250,
+            "version": 24,
+            "last_updated_timestamp": 1727008521,
+            "favorites": 26494,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 297324,
+            "version": 3,
+            "last_updated_timestamp": 1777434953,
+            "favorites": 17540,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 1631,
+            "version": 7,
+            "last_updated_timestamp": 1726907033,
+            "favorites": 15886,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 66149,
+            "version": 26,
+            "last_updated_timestamp": 1731229123,
+            "favorites": 9767,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 176747,
+            "version": 218,
+            "last_updated_timestamp": 1763860619,
+            "favorites": 7548,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 58725,
+            "version": 7,
+            "last_updated_timestamp": 1729999920,
+            "favorites": 6746,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 173779,
+            "version": 26,
+            "last_updated_timestamp": 1755018151,
+            "favorites": 5725,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 2805,
+            "version": 2,
+            "last_updated_timestamp": 1725638598,
+            "favorites": 5255,
+            "weekly_favorites": null
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/builds?hero_id=3&limit=10&only_latest=true&sort_by=favorites&sort_direction=desc&start=10",
+      "requested_at_utc": "2026-12-20T09:41:51.068499+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 68404,
+      "clickhouse_compressed_bytes": null,
+      "label": "Vindicta favorites page 10",
+      "summary": {
+        "rows": 10,
+        "builds": [
+          {
+            "build_id": 82133,
+            "version": 8,
+            "last_updated_timestamp": 1728291558,
+            "favorites": 4790,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 153054,
+            "version": 5,
+            "last_updated_timestamp": 1734374629,
+            "favorites": 4644,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 69636,
+            "version": 8,
+            "last_updated_timestamp": 1730500173,
+            "favorites": 4569,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 129661,
+            "version": 9,
+            "last_updated_timestamp": 1730223828,
+            "favorites": 4426,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 45287,
+            "version": 8,
+            "last_updated_timestamp": 1727611379,
+            "favorites": 4182,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 138701,
+            "version": 1,
+            "last_updated_timestamp": 1730385053,
+            "favorites": 3842,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 98388,
+            "version": 4,
+            "last_updated_timestamp": 1728772372,
+            "favorites": 3712,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 236445,
+            "version": 42,
+            "last_updated_timestamp": 1768868425,
+            "favorites": 3686,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 2988,
+            "version": 1,
+            "last_updated_timestamp": 1723148599,
+            "favorites": 3404,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 73256,
+            "version": 13,
+            "last_updated_timestamp": 1730043281,
+            "favorites": 3340,
+            "weekly_favorites": null
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/hero-build-stats?hero_ids=3&max_unix_timestamp=1797757200&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:41:52.077672+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 44954,
+      "clickhouse_compressed_bytes": "2285574",
+      "label": "Vindicta build stats all",
+      "summary": {
+        "rows": 464,
+        "top_by_matches": [
+          {
+            "hero_build_id": 554386,
+            "matches": 64990,
+            "wins": 32578,
+            "losses": 32412,
+            "players": 27404
+          },
+          {
+            "hero_build_id": 813434,
+            "matches": 17198,
+            "wins": 7777,
+            "losses": 9421,
+            "players": 9796
+          },
+          {
+            "hero_build_id": 317823,
+            "matches": 16541,
+            "wins": 8182,
+            "losses": 8359,
+            "players": 8431
+          }
+        ],
+        "sum_returned_matches": 259346
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/hero-build-stats?hero_ids=3&max_unix_timestamp=1797757200&min_average_badge=80&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:41:53.322288+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 3497,
+      "clickhouse_compressed_bytes": "425579",
+      "label": "Vindicta build stats average badge >= 80",
+      "summary": {
+        "rows": 36,
+        "top_by_matches": [
+          {
+            "hero_build_id": 554386,
+            "matches": 2323,
+            "wins": 1126,
+            "losses": 1197,
+            "players": 766
+          },
+          {
+            "hero_build_id": 608133,
+            "matches": 543,
+            "wins": 272,
+            "losses": 271,
+            "players": 222
+          },
+          {
+            "hero_build_id": 668001,
+            "matches": 277,
+            "wins": 134,
+            "losses": 143,
+            "players": 115
+          }
+        ],
+        "sum_returned_matches": 6389
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/ability-order-tree?hero_id=3&max_unix_timestamp=1797757200&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:41:54.332781+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 3525053,
+      "clickhouse_compressed_bytes": "32290555",
+      "label": "Vindicta ability tree",
+      "summary": {
+        "rows": 12655,
+        "one_point_prefixes": [
+          {
+            "ability_id": 2048438176,
+            "matches": 306046,
+            "wins": 150915
+          },
+          {
+            "ability_id": 537527508,
+            "matches": 70339,
+            "wins": 33836
+          },
+          {
+            "ability_id": 1796564033,
+            "matches": 27067,
+            "wins": 13094
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/item-flow-stats?hero_ids=3&max_unix_timestamp=1797757200&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:42:01.432596+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 2332530,
+      "clickhouse_compressed_bytes": null,
+      "label": "Vindicta item flow",
+      "summary": {
+        "summary": {
+          "wins": 197472,
+          "losses": 205256,
+          "matches": 402728,
+          "players": 157268,
+          "total_kills": 3370413,
+          "total_deaths": 2573976,
+          "total_assists": 4643818,
+          "avg_net_worth": 40308.939075505055,
+          "avg_duration_s": 2196.5691533739896
+        },
+        "baseline": {
+          "wins": 197472,
+          "losses": 205256,
+          "matches": 402728,
+          "players": 157268,
+          "total_kills": 3370413,
+          "total_deaths": 2573976,
+          "total_assists": 4643818,
+          "avg_net_worth": 40308.939075505055,
+          "avg_duration_s": 2196.5691533739896
+        },
+        "reached_per_column": [
+          401898,
+          400954,
+          386536,
+          273901
+        ],
+        "nodes": 545,
+        "edges": 21225,
+        "top_nodes_by_phase": [
+          {
+            "column": 0,
+            "item_id": 3077079169,
+            "matches": 314370,
+            "wins": 154504
+          },
+          {
+            "column": 1,
+            "item_id": 787198704,
+            "matches": 267364,
+            "wins": 129831
+          },
+          {
+            "column": 2,
+            "item_id": 2739107182,
+            "matches": 170395,
+            "wins": 85340
+          },
+          {
+            "column": 3,
+            "item_id": 3919289022,
+            "matches": 54202,
+            "wins": 27785
+          }
+        ]
+      }
+    },
+    {
+      "label": "Dynamo roster metadata",
+      "id": 11,
+      "name": "Dynamo",
+      "player_selectable": true,
+      "disabled": false,
+      "hero_item_slots": 15,
+      "scaling_stat_fields": 0
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/assets/items/by-hero-id/11",
+      "requested_at_utc": "2026-12-20T09:42:06.052459+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 63205,
+      "clickhouse_compressed_bytes": null,
+      "label": "Dynamo assets",
+      "summary": {
+        "rows": 5,
+        "types": {
+          "ability": 5
+        },
+        "assets": [
+          {
+            "id": 855695370,
+            "name": "Melee",
+            "property_count": 15,
+            "has_upgrades": false
+          },
+          {
+            "id": 3760705623,
+            "name": "Kinetic Pulse",
+            "property_count": 29,
+            "has_upgrades": true
+          },
+          {
+            "id": 2031714424,
+            "name": "Quantum Entanglement",
+            "property_count": 20,
+            "has_upgrades": true
+          },
+          {
+            "id": 492030745,
+            "name": "Rejuvenating Aurora",
+            "property_count": 20,
+            "has_upgrades": true
+          },
+          {
+            "id": 249410288,
+            "name": "Singularity",
+            "property_count": 21,
+            "has_upgrades": true
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/builds?hero_id=11&limit=10&only_latest=true&sort_by=favorites&sort_direction=desc&start=0",
+      "requested_at_utc": "2026-12-20T09:42:06.927808+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 76003,
+      "clickhouse_compressed_bytes": null,
+      "label": "Dynamo favorites page 0",
+      "summary": {
+        "rows": 10,
+        "builds": [
+          {
+            "build_id": 1047,
+            "version": 16,
+            "last_updated_timestamp": 1726492291,
+            "favorites": 209089,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 1092,
+            "version": 7,
+            "last_updated_timestamp": 1727530155,
+            "favorites": 9863,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 321445,
+            "version": 33,
+            "last_updated_timestamp": 1765905775,
+            "favorites": 8022,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 3536,
+            "version": 2,
+            "last_updated_timestamp": 1723394044,
+            "favorites": 7658,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 160055,
+            "version": 14,
+            "last_updated_timestamp": 1734901300,
+            "favorites": 6252,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 103834,
+            "version": 7,
+            "last_updated_timestamp": 1729196679,
+            "favorites": 6203,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 115594,
+            "version": 17,
+            "last_updated_timestamp": 1746748263,
+            "favorites": 5674,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 97008,
+            "version": 65,
+            "last_updated_timestamp": 1732339002,
+            "favorites": 3721,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 175845,
+            "version": 24,
+            "last_updated_timestamp": 1742479787,
+            "favorites": 3522,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 13680,
+            "version": 2,
+            "last_updated_timestamp": 1724944969,
+            "favorites": 3444,
+            "weekly_favorites": null
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/builds?hero_id=11&limit=10&only_latest=true&sort_by=favorites&sort_direction=desc&start=10",
+      "requested_at_utc": "2026-12-20T09:42:08.024354+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 73488,
+      "clickhouse_compressed_bytes": null,
+      "label": "Dynamo favorites page 10",
+      "summary": {
+        "rows": 10,
+        "builds": [
+          {
+            "build_id": 155450,
+            "version": 9,
+            "last_updated_timestamp": 1736153793,
+            "favorites": 3393,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 105466,
+            "version": 2,
+            "last_updated_timestamp": 1729318711,
+            "favorites": 3288,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 91470,
+            "version": 16,
+            "last_updated_timestamp": 1729757163,
+            "favorites": 2927,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 106395,
+            "version": 2,
+            "last_updated_timestamp": 1728678303,
+            "favorites": 2811,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 73276,
+            "version": 5,
+            "last_updated_timestamp": 1730284559,
+            "favorites": 2617,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 66292,
+            "version": 7,
+            "last_updated_timestamp": 1731229167,
+            "favorites": 2545,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 159464,
+            "version": 12,
+            "last_updated_timestamp": 1738205724,
+            "favorites": 2506,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 76281,
+            "version": 13,
+            "last_updated_timestamp": 1727928579,
+            "favorites": 2424,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 78832,
+            "version": 2,
+            "last_updated_timestamp": 1727499309,
+            "favorites": 2413,
+            "weekly_favorites": null
+          },
+          {
+            "build_id": 1640,
+            "version": 18,
+            "last_updated_timestamp": 1726202779,
+            "favorites": 2408,
+            "weekly_favorites": null
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/hero-build-stats?hero_ids=11&max_unix_timestamp=1797757200&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:42:09.662849+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 42538,
+      "clickhouse_compressed_bytes": "763658",
+      "label": "Dynamo build stats all",
+      "summary": {
+        "rows": 434,
+        "top_by_matches": [
+          {
+            "hero_build_id": 625258,
+            "matches": 46761,
+            "wins": 25323,
+            "losses": 21438,
+            "players": 19976
+          },
+          {
+            "hero_build_id": 663674,
+            "matches": 17331,
+            "wins": 9235,
+            "losses": 8096,
+            "players": 8058
+          },
+          {
+            "hero_build_id": 199220,
+            "matches": 16295,
+            "wins": 8565,
+            "losses": 7730,
+            "players": 8271
+          }
+        ],
+        "sum_returned_matches": 245818
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/hero-build-stats?hero_ids=11&max_unix_timestamp=1797757200&min_average_badge=80&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:42:11.001201+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 3033,
+      "clickhouse_compressed_bytes": "416010",
+      "label": "Dynamo build stats average badge >= 80",
+      "summary": {
+        "rows": 31,
+        "top_by_matches": [
+          {
+            "hero_build_id": 384276,
+            "matches": 845,
+            "wins": 496,
+            "losses": 349,
+            "players": 316
+          },
+          {
+            "hero_build_id": 663674,
+            "matches": 593,
+            "wins": 333,
+            "losses": 260,
+            "players": 230
+          },
+          {
+            "hero_build_id": 552870,
+            "matches": 493,
+            "wins": 263,
+            "losses": 230,
+            "players": 210
+          }
+        ],
+        "sum_returned_matches": 4915
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/ability-order-tree?hero_id=11&max_unix_timestamp=1797757200&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:42:12.025341+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 3381185,
+      "clickhouse_compressed_bytes": "14182778",
+      "label": "Dynamo ability tree",
+      "summary": {
+        "rows": 11900,
+        "one_point_prefixes": [
+          {
+            "ability_id": 3760705623,
+            "matches": 383490,
+            "wins": 202408
+          },
+          {
+            "ability_id": 492030745,
+            "matches": 9344,
+            "wins": 4686
+          },
+          {
+            "ability_id": 2031714424,
+            "matches": 3080,
+            "wins": 1634
+          }
+        ]
+      }
+    },
+    {
+      "url": "https://api.deadlock-api.com/v1/analytics/item-flow-stats?hero_ids=11&max_unix_timestamp=1797757200&min_matches=20&min_unix_timestamp=1797152400",
+      "requested_at_utc": "2026-12-20T09:42:16.027863+00:00",
+      "status": 200,
+      "cached": false,
+      "bytes": 2424784,
+      "clickhouse_compressed_bytes": null,
+      "label": "Dynamo item flow",
+      "summary": {
+        "summary": {
+          "wins": 208390,
+          "losses": 186858,
+          "matches": 395248,
+          "players": 149226,
+          "total_kills": 1886469,
+          "total_deaths": 2396228,
+          "total_assists": 6063607,
+          "avg_net_worth": 41807.85068868154,
+          "avg_duration_s": 2212.524969133304
+        },
+        "baseline": {
+          "wins": 208390,
+          "losses": 186858,
+          "matches": 395248,
+          "players": 149226,
+          "total_kills": 1886469,
+          "total_deaths": 2396228,
+          "total_assists": 6063607,
+          "avg_net_worth": 41807.85068868154,
+          "avg_duration_s": 2212.524969133304
+        },
+        "reached_per_column": [
+          394769,
+          393624,
+          381410,
+          277290
+        ],
+        "nodes": 557,
+        "edges": 22082,
+        "top_nodes_by_phase": [
+          {
+            "column": 0,
+            "item_id": 3776945997,
+            "matches": 270575,
+            "wins": 143673
+          },
+          {
+            "column": 1,
+            "item_id": 787198704,
+            "matches": 202113,
+            "wins": 109017
+          },
+          {
+            "column": 2,
+            "item_id": 1193964439,
+            "matches": 166530,
+            "wins": 89076
+          },
+          {
+            "column": 3,
+            "item_id": 915014646,
+            "matches": 102122,
+            "wins": 53368
+          }
+        ]
+      }
+    }
+  ]
+}

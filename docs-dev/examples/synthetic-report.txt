@@ -1,0 +1,8 @@
+Data engine snapshot 9b86aa0646328826eb68822287ac720bf168a601c507441d4a6d18760bab4c35
+Source: synthetic fixture; not game data
+Retrieved UTC: 2026-01-01T00:00:00Z
+Heroes: 3; abilities: 3; build-stat rows: 1
+Added hero IDs: [1, 3, 11]
+Removed hero IDs: []
+Changed hero IDs: []
+Freshness: stale

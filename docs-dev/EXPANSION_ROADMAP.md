@@ -1,0 +1,13 @@
+# Expansion roadmap
+
+1. **Restore execution and establish baseline.** Inspect the actual local working tree and any local instructions; run `python tests/validate.py` and `node tests/logic.test.cjs`, compare deployed HTML, assets and behavior with the pinned snapshot, and establish Pages source. The remote README says deployment was not authorized; Pages is reported enabled, so neither assumption is sufficient.
+2. **Finish source qualification.** Run the live three-hero matrix and exact version/rank/build-revision joins listed in DATA_SOURCE_QUALIFICATION.md. Capture reproducible sanitized evidence, errors, request costs, sample sizes and coverage. Confirm API caching and redistribution terms and Valve/community content rights.
+3. **Offline engine prototype.** Add isolated retrieval, cache, normalization, schema and patch detection modules with fixtures and failure tests. Do not change production assets. Review deterministic outputs and last-known-good behavior locally.
+4. **Statistical validation.** Test revision attribution, coverage, selection bias, calibration, sparse samples and rank/patch filters. Suppress unsupported categories and fewer-than-ten outputs rather than manufacture rankings.
+5. **Owner review and staged implementation.** Decide which content is legally and statistically fit for use. Only then add features, user-facing attribution and schedule. Test accessibility, existing search, counters, item details, favorites and relative Pages paths. Deploy only with separately authorized release.
+
+Dependencies: rights and reliable patch identity precede publishing; verified build selection and revision history precede build rankings; observed player-match joins precede leaderboard claims. One-hour leaderboard updates and hourly analytics cache are source documentation, not guaranteed freshness. Proposed daily jobs and patch-triggered manual refresh are initial estimates pending measurement. No paid services are required by the proposed architecture.
+
+## Recovery progress, 2026-12-20
+
+Production file parity and a browser smoke test passed; baseline tests passed on an LF-normalized Git archive, while the Windows checkout hash test failed on CRLF conversion. A three-hero seven-day API sample and four offline probe tests ran successfully. Finish measuring match inclusion, selected-guide vs purchase discrepancies, historical revisions, exact patch identity, player-level ranks and verifiable professional use before claiming qualification. Complete rights clearance before publishing data. Existing production files remain unchanged.
