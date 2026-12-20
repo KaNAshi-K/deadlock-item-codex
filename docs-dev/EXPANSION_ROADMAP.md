@@ -28,3 +28,7 @@ An offline synthetic ranking preview and deterministic observed-selection, win-r
 ## Phase 7B — top builds preview
 
 Synthetic roster-wide top-ten views, explicit badge cohorts, Build Lab preview links and a fail-closed real-data publication boundary are under review. Historical private sensitivity evidence and release blockers are recorded in TOP_BUILDS.md.
+
+## Phase 8 — contextual counter advisor
+
+A local editorial advisor uses existing guide lists and synthetic enemy context. Real hero-specific mappings, gameplay effectiveness, updated game data and publication rights remain unqualified. See COUNTER_ADVISOR.md.
