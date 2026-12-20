@@ -32,3 +32,7 @@ Synthetic roster-wide top-ten views, explicit badge cohorts, Build Lab preview l
 ## Phase 8 — contextual counter advisor
 
 A local editorial advisor uses existing guide lists and synthetic enemy context. Real hero-specific mappings, gameplay effectiveness, updated game data and publication rights remain unqualified. See COUNTER_ADVISOR.md.
+
+## Phase 9 — hypothetical combat calculator
+
+A static arithmetic preview compares user-supplied synthetic scenarios. The real combat and item-scaling model remains unqualified; see COMBAT_CALCULATORS.md.

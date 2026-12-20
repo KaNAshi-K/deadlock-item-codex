@@ -1,7 +1,7 @@
 name: Hero preview Linux checks
 on:
   push:
-    branches: [codex/hero-codex-prototype, codex/build-lab-foundation, codex/advanced-build-lab, codex/build-sharing, codex/build-analytics, codex/top-builds, codex/counter-advisor]
+    branches: [codex/hero-codex-prototype, codex/build-lab-foundation, codex/advanced-build-lab, codex/build-sharing, codex/build-analytics, codex/top-builds, codex/counter-advisor, codex/combat-calculators]
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,6 +25,7 @@ jobs:
         run: |
           node tests/logic.test.cjs
           node tests/counter_advisor.test.cjs
+          node tests/combat_model.test.cjs
           node tests/build_lab.test.cjs
           node tests/advanced_build_lab.test.cjs
           node tests/portable_build.test.cjs
