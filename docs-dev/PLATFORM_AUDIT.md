@@ -84,3 +84,7 @@ The former Build Lab storage-write finding is addressed in the Phase 12B branch 
 ## Phase 12C status — local candidate under review
 
 A deterministic, allowlisted local static candidate and integrity verifier are implemented. The candidate retains existing unqualified item data and is not authorized for publication. Keyboard focus, reduced motion, accessibility-tree/name smoke checks, representative contrast and Chrome/Edge responsive checks passed; actual screen-reader testing, Firefox/Safari, comprehensive WCAG review and release/rollback execution remain outstanding. See [RELEASE_CANDIDATE.md](RELEASE_CANDIDATE.md).
+
+## Phase 12D status — private pipeline under review
+
+The Phase 12D branch connects existing private acquisition and normalization with freshness checks, unqualified ranking suppression, tracking, exclusive locking, backup, explicit retention and non-destructive restore. A previously acquired roster and cached statistics were exercised offline; upstream generation freshness and patch attribution remain unknown. This does not resolve rights, automatic item/stat acquisition, off-device backup or public release. See [PRIVATE_DATA_PIPELINE.md](PRIVATE_DATA_PIPELINE.md).

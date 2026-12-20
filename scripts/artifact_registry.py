@@ -4,7 +4,7 @@ Registry membership does not establish legal permission. Changes require owner r
 """
 ARTIFACTS = {'.github/workflows/hero-preview-linux.yml': {'kind': 'project-configuration',
                                               'origin': 'reviewed workflow configuration',
-                                              'sha256': '421e6f04850615879bcf60e782b66eb35733bd3bf7d68dd34614d2bb30873c9d'},
+                                              'sha256': 'adc1bcc9fb3b0c3b0d6127243db9bfd841d539aa4d3b86fbf955f736bf575275'},
  'analytics-preview/demo.json': {'kind': 'synthetic',
                                  'origin': 'scripts/generate_analytics_demo.py',
                                  'sha256': '0a47211bf069291125f08982a9c4f1d85aa0f0235eea7170ebeb3da88d1ce004'},
