@@ -1,0 +1,79 @@
+{
+  "analytics": {
+    "coverage": null,
+    "qualification": "synthetic only",
+    "rows": [
+      {
+        "adjusted_score": 0.45244602997442135,
+        "build_id": 990001,
+        "hero_id": 900001,
+        "losses": 45,
+        "matches": 100,
+        "observed_win_rate": 0.55,
+        "patch": "synthetic-match-patch",
+        "retrieved_at_utc": "2026-01-10T00:00:00Z",
+        "revision": "synthetic-revision",
+        "source": "synthetic only",
+        "wins": 55
+      }
+    ]
+  },
+  "changes": {
+    "abilities": {
+      "added": 0,
+      "changed": 1,
+      "removed": 0
+    },
+    "heroes": {
+      "added": 0,
+      "changed": 0,
+      "removed": 0
+    },
+    "items": {
+      "added": 0,
+      "changed": 1,
+      "removed": 0
+    },
+    "reported_patch": "reported id changed",
+    "source_version": "changed",
+    "statistics": {
+      "added_rows": 0,
+      "changed_comparable_rows": 1,
+      "comparable_rows": 1,
+      "incomparable_rows": 0,
+      "removed_rows": 0,
+      "status": "observational only; no patch attribution"
+    }
+  },
+  "demo": true,
+  "freshness": {
+    "age_seconds": 0.0,
+    "as_of_utc": "2026-01-10T00:00:00Z",
+    "max_age_seconds": 86400,
+    "stale": false
+  },
+  "history": [
+    {
+      "reported_patch": {
+        "id": "demo patch A",
+        "source": "Synthetic fixture"
+      },
+      "retrieved_at_utc": "2026-01-09T00:00:00Z",
+      "source": "Synthetic fixture",
+      "source_version": "demo-1"
+    },
+    {
+      "reported_patch": {
+        "id": "demo patch B",
+        "source": "Synthetic fixture"
+      },
+      "retrieved_at_utc": "2026-01-10T00:00:00Z",
+      "source": "Synthetic fixture",
+      "source_version": "demo-2"
+    }
+  ],
+  "observation_window": {
+    "end_utc": "2026-01-08T00:00:00Z",
+    "start_utc": "2026-01-01T00:00:00Z"
+  }
+}

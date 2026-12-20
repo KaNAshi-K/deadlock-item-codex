@@ -36,3 +36,7 @@ A local editorial advisor uses existing guide lists and synthetic enemy context.
 ## Phase 9 — hypothetical combat calculator
 
 A static arithmetic preview compares user-supplied synthetic scenarios. The real combat and item-scaling model remains unqualified; see COMBAT_CALCULATORS.md.
+
+## Phase 10 — patch and meta tracking
+
+A private, checksum-linked snapshot refresh and synthetic patch/meta dashboard are under review. Reported patch IDs are not causal attribution, and real-data publication remains unqualified. See PATCH_META_TRACKING.md.

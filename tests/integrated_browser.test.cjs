@@ -40,6 +40,10 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
  await ev("(()=>{let d=document.querySelector('#module').contentDocument;d.querySelector('input[value=reload]').checked=true;d.querySelector('#calculate').click()})()");
  assert.ok(await ev("document.querySelector('#module').contentDocument.querySelector('#results').textContent.includes('suppressed')"));
  assert.equal(await ev("document.querySelector('#module').contentDocument.querySelectorAll('#results table').length"),0);
+ await ev("document.querySelector('[data-view=meta]').click()");await wait("document.querySelector('#module')?.contentDocument?.querySelectorAll('#history li').length===2");
+ assert.ok(await ev("document.querySelector('#module').contentDocument.body.textContent.includes('fictional')"));
+ assert.ok(await ev("document.querySelector('#module').contentDocument.querySelector('#changes').textContent.includes('reported id changed')"));
+ assert.ok(await ev("document.querySelector('#module').contentDocument.querySelector('#meta').textContent.includes('coverage unknown')"));
  for(const width of [768,390]){await call('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:width<600});await delay(150);assert.ok(await ev('document.documentElement.scrollWidth<=innerWidth'));assert.ok(await ev("(()=>{let f=document.querySelector('#module');return f.contentDocument.documentElement.scrollWidth<=f.clientWidth})()"));}
  if(process.env.INTEGRATED_SCREENSHOT_DIR){let r=await call('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(process.env.INTEGRATED_SCREENSHOT_DIR,'integrated-mobile.png'),Buffer.from(r.data,'base64'))}
  console.log(JSON.stringify({items:items.count,heroes:'loaded',buildLab:'loaded',saved:'preserved',focus:'navigation retained',layouts:[1440,768,390]},null,2));ws.close();
