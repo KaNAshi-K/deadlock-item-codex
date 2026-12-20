@@ -52,4 +52,4 @@ No new source artwork, descriptions or real profiles should be published without
 
 ## Validation and release gate
 
-The synthetic full-size preview, private acquisition, automated tests, browser checks, screenshots and Linux status are reported in [HERO_CODEX_PROTOTYPE.md](HERO_CODEX_PROTOTYPE.md). This is a private qualification and local usability prototype. Production integration requires source/rights clearance, authoritative current-patch reconciliation, a documented unit/scaling model, accessibility review and explicit release approval.
+The synthetic full-size preview, private acquisition, automated tests and screenshots are reported in [HERO_CODEX_PROTOTYPE.md](HERO_CODEX_PROTOTYPE.md). The [Linux GitHub Actions run](https://github.com/KaNAshi-K/deadlock-item-codex/actions/runs/50611993896) passed its Python baseline/fixture and JavaScript item/browser steps on commit `c3f8fcd`. This is a private qualification and local usability prototype. Production integration requires source/rights clearance, authoritative current-patch reconciliation, a documented unit/scaling model, accessibility review and explicit release approval.
