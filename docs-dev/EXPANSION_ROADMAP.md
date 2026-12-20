@@ -52,3 +52,7 @@ Local previews provide a fictional navigable map and evidence-labeled, searchabl
 ### 12C local candidate
 
 The local-only allowlisted candidate and its integrity tests are under review. Existing item-content rights and the manual accessibility, cross-engine and release gates remain open; see RELEASE_CANDIDATE.md.
+
+## Phase 12D — independent private automation
+
+A single-writer private pipeline connects opt-in acquisition, schema adapters, freshness, suppressed ranking, tracking, verified backup and guarded retention. Existing private samples were tested offline; source rights, upstream freshness, off-device backup and release remain unresolved. See PRIVATE_DATA_PIPELINE.md.

@@ -46,7 +46,11 @@ def compare(previous,current):
     heroes=lambda s:{h['id']:{k:v for k,v in h.items() if k!='abilities'} for h in s['heroes']}
     abilities=lambda s:{(h['id'],a['id']):a for h in s['heroes'] for a in h['abilities']}
     olditems,newitems=previous.get('items'),current.get('items')
-    items=None if olditems is None or newitems is None else changes({i['id']:i for i in olditems},{i['id']:i for i in newitems})
+    oldcontainer=previous.get('pipeline_provenance');newcontainer=current.get('pipeline_provenance')
+    oldprov=oldcontainer.get('items_provenance') if isinstance(oldcontainer,dict) else None;newprov=newcontainer.get('items_provenance') if isinstance(newcontainer,dict) else None
+    pipeline_items='pipeline_provenance' in previous or 'pipeline_provenance' in current
+    item_source_unknown=pipeline_items and (not isinstance(oldprov,dict) or not isinstance(newprov,dict) or oldprov.get('source')!=newprov.get('source'))
+    items=None if olditems is None or newitems is None or item_source_unknown else changes({i['id']:i for i in olditems},{i['id']:i for i in newitems})
     oldstats={(x['hero_id'],x['build_id']):x for x in previous['build_stats']};newstats={(x['hero_id'],x['build_id']):x for x in current['build_stats']}
     comparable=changed=incomparable=0
     for k in oldstats.keys() & newstats.keys():

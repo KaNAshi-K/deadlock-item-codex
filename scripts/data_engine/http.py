@@ -54,13 +54,15 @@ class Client:
                     self.cache.put(url, payload)
                 return payload
             except HTTPError as exc:
-                if exc.code not in (429, 500, 502, 503) or attempt + 1 == self.attempts:
+                if exc.code not in (429, 500, 502, 503, 504) or attempt + 1 == self.attempts:
                     raise RetrievalError(f'HTTP {exc.code}') from exc
                 delay = retry_delay(exc.headers.get('Retry-After'), attempt)
+                if exc.code == 429:
+                    delay = max(1, delay)
                 if delay > self.max_wait:
                     raise RetrievalError('Retry-After exceeds maximum wait') from exc
                 self.sleep(delay)
-            except (URLError, TimeoutError) as exc:
+            except (URLError, TimeoutError, ConnectionError) as exc:
                 if attempt + 1 == self.attempts:
                     raise RetrievalError('Network retry budget exhausted') from exc
                 self.sleep(min(2 ** attempt, self.max_wait))

@@ -1,7 +1,7 @@
 name: Hero preview Linux checks
 on:
   push:
-    branches: [codex/hero-codex-prototype, codex/build-lab-foundation, codex/advanced-build-lab, codex/build-sharing, codex/build-analytics, codex/top-builds, codex/counter-advisor, codex/combat-calculators, codex/patch-meta-tracking, codex/map-learning-center, codex/safety-integrity, codex/platform-release-preview]
+    branches: [codex/hero-codex-prototype, codex/build-lab-foundation, codex/advanced-build-lab, codex/build-sharing, codex/build-analytics, codex/top-builds, codex/counter-advisor, codex/combat-calculators, codex/patch-meta-tracking, codex/map-learning-center, codex/safety-integrity, codex/platform-release-preview, codex/private-data-automation]
   workflow_dispatch:
 permissions:
   contents: read
