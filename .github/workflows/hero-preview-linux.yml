@@ -1,0 +1,32 @@
+name: Hero preview Linux checks
+on:
+  push:
+    branches: [codex/hero-codex-prototype]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Python baseline and fixtures
+        run: |
+          python3 scripts/check_private_data.py
+          python3 tests/validate.py
+          python3 -m unittest discover -s tests -p 'test_*.py' -v
+      - name: JavaScript item and hero browser tests
+        run: |
+          node tests/logic.test.cjs
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory .. > /tmp/hero-preview-http.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8765/deadlock-item-codex/hero-preview/ > /dev/null && break; sleep 1; done
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium || true)"
+          if [ -z "$CHROME_PATH" ]; then echo 'Chrome unavailable; browser test cannot run'; exit 1; fi
+          node tests/hero_browser.test.cjs
+          node tests/integrated_browser.test.cjs
