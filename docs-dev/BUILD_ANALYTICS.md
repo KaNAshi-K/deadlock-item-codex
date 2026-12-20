@@ -1,0 +1,11 @@
+# Build analytics foundation
+
+This is an offline, synthetic-only prototype. Run `python -m scripts.generate_analytics_demo` to regenerate the committed preview from invented records; serve the repository parent over HTTP and open `integrated-preview/#rankings`. Production `docs/` is unchanged. Generated values are not real rankings.
+
+`scripts.data_engine.ranking.rank_builds` consumes normalized build-stat rows from the existing engine. The caller must explicitly supply the hero, UTC observation window, source, match-average badge minimum, as-of time, minimum matches, maximum age and qualification flag. Rows with missing or inconsistent fields, mismatched cohorts, stale retrieval or window end, insufficient samples, conflicting duplicate build IDs, or a false qualification flag are suppressed. Identical duplicate rows are counted once. Do not mix sources or windows. The qualification flag is a caller-controlled gate, not evidence that a source is qualified. A filtered match-average badge is not an individual player's rank.
+
+Popularity is observed selected-guide match count, not favorites or all-player popularity. Observed win rate is wins divided by matches. Adjusted ranking uses the two-sided 95% Wilson lower confidence bound of observed wins/matches. Ties use sample count then stable build ID (popularity uses ID). Parameters and synthetic example threshold are illustrative, not calibrated for release. No claim is made that the score removes selection bias. The result includes exclusions and provenance; coverage remains unknown when its denominator is unavailable.
+
+Real analytics remain unqualified for publication: match coverage is incomplete, guide revisions are not tied to observed matches, patch attribution is missing, and observations are subject to selection and survivorship bias. No current-patch, player-rank, causal effectiveness or recommendation claims are supported. Data rights remain unresolved. Keep real inputs and outputs in private storage, outside Git and CI artifacts. Do not turn the caller qualification flag into an automatic release gate without an independent qualification policy and calibrated thresholds.
+
+Run `python -m unittest tests.test_ranking` and the existing Python, Node and browser suites. The demo is static and needs no backend, account or paid service.

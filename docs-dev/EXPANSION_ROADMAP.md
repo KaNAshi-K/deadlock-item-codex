@@ -20,3 +20,7 @@ The local Build Lab adds item comparison, explicitly ordered staged purchase pla
 ## Phase 6C development
 
 The local Build Lab adds bounded static shared links, preview-first JSON import/export and collection backup/restore. Links and backups do not establish licensing or game-data accuracy. Missing references and catalog mismatches block import while preserving exportable previews. Release still requires rights clearance, production packaging and a broader accessibility audit. Phase 7 remains separate.
+
+## Phase 7A — analytics prototype
+
+An offline synthetic ranking preview and deterministic observed-selection, win-rate and Wilson lower-bound engine are under review. Real-data publication remains blocked by source rights, incomplete coverage, revision and patch attribution, and uncalibrated thresholds. See BUILD_ANALYTICS.md.
