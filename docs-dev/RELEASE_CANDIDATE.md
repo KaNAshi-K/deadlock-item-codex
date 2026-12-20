@@ -26,7 +26,7 @@ The build fails above **2 MiB total runtime payload** or **720 KiB per file**, e
 
 The shell skip link now moves focus without changing the selected route; item search receives an accessible name; keyboard focus returns to regenerated item filter/save/guide controls when appropriate. The shell wraps navigation and respects reduced-motion preference in loaded modules. Existing marker controls have a keyboard-operable list and pan/zoom buttons. Automated checks exercised visible control names, Chrome's accessibility tree, representative text contrast pairs, keyboard activation, focus, 320/390/768/1440 CSS widths, search, module navigation and storage/sharing. Chrome and Microsoft Edge passed on Windows; both use Chromium and do **not** substitute for independent browser-engine testing.
 
-Not performed: actual NVDA, JAWS, VoiceOver or other screen-reader sessions; Firefox or Safari/WebKit; comprehensive WCAG contrast and non-text contrast; 200–400% zoom/reflow, high-contrast mode, switch control, touch-device, localization and low-vision user testing. The production item page retains nested interactive card controls in this local candidate; evaluate its screen-reader behavior and semantics in the manual audit. Automated accessible-name checks are smoke tests, not accessibility certification.
+Not performed: actual NVDA, JAWS, VoiceOver or other screen-reader sessions; Firefox or Safari; comprehensive WCAG contrast and non-text contrast; 200–400% zoom/reflow, high-contrast mode, switch control, touch-device, localization and low-vision user testing. The integrated preview replaces nested card button semantics with separate details buttons. The unchanged standalone production item page still has nested controls; manual screen-reader testing remains necessary. Automated accessible-name checks are smoke tests, not accessibility certification.
 
 ## Release and rollback procedure (planning only)
 
@@ -36,3 +36,11 @@ Not performed: actual NVDA, JAWS, VoiceOver or other screen-reader sessions; Fir
 4. If a release fails validation, preserve the current public version and candidate for diagnosis; never overwrite it with an unverified output. If an already authorized release must be rolled back, restore the separately verified previous artifact under the owner's deployment procedure and verify public bytes and navigation. The builder's refusal to overwrite an existing destination and its tamper tests protect local candidates; they do not prove a live rollback.
 
 No network publishing, paid service, backend, external communication or production change occurs in this phase.
+
+## Phase 12E: independently sealed local rollback
+
+After `--verify` succeeds against the reviewed staged sources, record the returned `manifest_sha256` independently of the artifact. Retain the verified directory unchanged. When the checkout later changes, verify that retained candidate with `python -m scripts.build_release_preview --output <old-candidate> --verify-sealed <recorded-manifest-sha256>`. This verifies the old manifest and its listed bytes, sizes, safe paths and budgets; it does not revalidate the old source, establish authorship, prove rights, or authorize publication. A seal stored only beside a mutable candidate provides no independent trust. `--verify` remains the stronger current-source comparison.
+
+A fixture test built two local versions, rejected the old one against changed sources, verified the independently sealed old version, detected corruption in the newer one and rejected a modified old manifest and traversal path. No hosting rollback or deployment was performed.
+
+On Windows, Playwright WebKit 26.5 exercised the local candidate's keyboard item details, focus restoration, hero search, Build Lab save/reload, fictional map controls, learning search, reduced motion and 640/320 CSS-pixel reflow; no external runtime requests were seen. This is not a Safari or assistive-technology test, and CSS-pixel viewport checks do not prove actual browser zoom. Firefox was unavailable. The Build Lab name edit no longer redraws the item directory before a pointer click completes.

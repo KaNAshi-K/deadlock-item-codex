@@ -88,3 +88,8 @@ A deterministic, allowlisted local static candidate and integrity verifier are i
 ## Phase 12D status — private pipeline under review
 
 The Phase 12D branch connects existing private acquisition and normalization with freshness checks, unqualified ranking suppression, tracking, exclusive locking, backup, explicit retention and non-destructive restore. A previously acquired roster and cached statistics were exercised offline; upstream generation freshness and patch attribution remain unknown. This does not resolve rights, automatic item/stat acquisition, off-device backup or public release. See [PRIVATE_DATA_PIPELINE.md](PRIVATE_DATA_PIPELINE.md).
+
+
+### Phase 12E qualification update
+
+The local-only candidate now exposes native item details buttons in the integrated shell and preserves item-click targets when a build name is committed. A separately retained manifest seal verifies an older local candidate independently of current staged sources. See [RELEASE_READINESS_12E.md](RELEASE_READINESS_12E.md) for executed tests, Firefox and assistive-technology gaps, real-data automation limits, and unresolved publication blockers. Production files remain unchanged.
