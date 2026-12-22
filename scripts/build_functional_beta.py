@@ -7,6 +7,11 @@ from scripts.build_beta_info import FEATURES
 MODULES = {'build-lab': ['build-lab/'+x for x in ('index.html','lab.css','engine.js','store.js','state.js','app.js','advanced.js','advanced-ui.js')], 'combat': ['combat-preview/'+x for x in ('index.html','combat.css','engine.js','app.js')], 'learn': ['learning-preview/'+x for x in ('index.html','learning.css','content.js','app.js')]}
 BLOCKED={'items','heroes','rankings','advisor','meta','map'}
 
+def _replace_checked(data, old, new, expected=None):
+ count=data.count(old)
+ if not count or (expected is not None and count!=expected):raise ValueError('Required beta transformation does not match source')
+ return data.replace(old,new)
+
 def render(enabled):
  enabled=set(enabled); unknown=enabled-set(FEATURES)-set(MODULES)-{'sharing'}
  if 'sharing' in enabled and 'build-lab' not in enabled: raise ValueError('Sharing requires Build Lab')
@@ -20,15 +25,15 @@ def render(enabled):
   files['docs/style.css']=rest
  if enabled & {'build-lab','combat'}:
   for name in ('build-lab/engine.js','build-lab/store.js'): files[name]=_reviewed_source(name)
-  files['build-lab/store.js']=files['build-lab/store.js'].replace(b'deadlock-codex-builds-v',b'deadlock-beta-demo-builds-v')
+  files['build-lab/store.js']=_replace_checked(files['build-lab/store.js'],b'deadlock-codex-builds-v',b'deadlock-beta-demo-builds-v',2)
   items=[{'id':'demo_'+str(i),'name':'Demo item '+str(i),'category':c,'cost':100*i,'components':[],'upgrades':[],'sections':[],'summary':'Fictional example; not a game item.'} for i,c in enumerate(('weapon','vitality','spirit'),1)]
   files['docs/items.json']=(json.dumps(items,sort_keys=True,separators=(',',':'))+'\n').encode()
   files['hero-preview/heroes.json']=b'{"demo":true,"heroes":[]}\n'
  if 'build-lab' in enabled:
-  path='build-lab/index.html';files[path]=files[path].replace(b'Prototype: item data is pinned to build 6913. Hero profiles are synthetic.',b'Demonstration only: all items and prices are fictional; no hero profiles are included.')
+  path='build-lab/index.html';files[path]=_replace_checked(files[path],b'Prototype: item data is pinned to build 6913. Hero profiles are synthetic.',b'Demonstration only: all items and prices are fictional; no hero profiles are included.',1)
   if 'sharing' in enabled:
    for path in ('build-lab/portable.js','build-lab/portable-ui.js'): files[path]=_reviewed_source(path)
-   path='build-lab/portable.js';files[path]=files[path].replace(b"'item-catalog'",b"'synthetic-beta-items'").replace(b'6913',b'1')
+   path='build-lab/portable.js';files[path]=_replace_checked(files[path],b"'item-catalog'",b"'synthetic-beta-items'",3);files[path]=_replace_checked(files[path],b'6913',b'1',3)
   else:
    path='build-lab/index.html';data=files[path]; start=data.index(b'<section class="panel advanced"><details id="sharing">'); end=data.index(b'</details></section>',start)+len(b'</details></section>'); files[path]=data[:start]+data[end:];files[path]=files[path].replace(b'<script src="portable.js"></script>',b'').replace(b'<script src="portable-ui.js" defer></script>',b'')
  if 'learn' in enabled:
